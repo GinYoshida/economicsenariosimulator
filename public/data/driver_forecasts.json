@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-20T13:12:45.502774+00:00",
+  "generated_at": "2026-11-27T13:12:47.955758+00:00",
   "horizon": 12,
   "z": 1.2816,
   "drivers": [
@@ -954,942 +954,935 @@
       "unit": "di",
       "points": [
         {
-          "date": "2016-10-01",
-          "actual": 44.1,
-          "backcast": 42.60851064062195,
-          "mean": null,
-          "std": null
-        },
-        {
           "date": "2016-11-01",
           "actual": 47.1,
-          "backcast": 44.11640207803406,
+          "backcast": 44.116402114282344,
           "mean": null,
           "std": null
         },
         {
           "date": "2016-12-01",
           "actual": 49.6,
-          "backcast": 47.13210521895386,
+          "backcast": 47.1321052593459,
           "mean": null,
           "std": null
         },
         {
           "date": "2017-01-01",
           "actual": 47.0,
-          "backcast": 49.64502615823628,
+          "backcast": 49.64502617282711,
           "mean": null,
           "std": null
         },
         {
           "date": "2017-02-01",
           "actual": 46.6,
-          "backcast": 47.03125004844261,
+          "backcast": 47.031249996317165,
           "mean": null,
           "std": null
         },
         {
           "date": "2017-03-01",
           "actual": 49.7,
-          "backcast": 46.62901555266879,
+          "backcast": 46.6290155406146,
           "mean": null,
           "std": null
         },
         {
           "date": "2017-04-01",
           "actual": 49.5,
-          "backcast": 49.74484533104837,
+          "backcast": 49.74484535574679,
           "mean": null,
           "std": null
         },
         {
           "date": "2017-05-01",
           "actual": 48.9,
-          "backcast": 49.543589767488065,
+          "backcast": 49.54358973866963,
           "mean": null,
           "std": null
         },
         {
           "date": "2017-06-01",
           "actual": 48.2,
-          "backcast": 48.940306148636274,
+          "backcast": 48.94030611789516,
           "mean": null,
           "std": null
         },
         {
           "date": "2017-07-01",
           "actual": 49.8,
-          "backcast": 48.23654824612898,
+          "backcast": 48.23654821920718,
           "mean": null,
           "std": null
         },
         {
           "date": "2017-08-01",
           "actual": 47.9,
-          "backcast": 49.844444439193495,
+          "backcast": 49.844444439513346,
           "mean": null,
           "std": null
         },
         {
           "date": "2017-09-01",
           "actual": 48.2,
-          "backcast": 47.93467340692793,
+          "backcast": 47.93467336292181,
           "mean": null,
           "std": null
         },
         {
           "date": "2017-10-01",
           "actual": 47.0,
-          "backcast": 48.23600000494264,
+          "backcast": 48.23599999597299,
           "mean": null,
           "std": null
         },
         {
           "date": "2017-11-01",
           "actual": 50.5,
-          "backcast": 47.02985076777725,
+          "backcast": 47.0298507428782,
           "mean": null,
           "std": null
         },
         {
           "date": "2017-12-01",
           "actual": 52.2,
-          "backcast": 50.54702966977773,
+          "backcast": 50.547029697886515,
           "mean": null,
           "std": null
         },
         {
           "date": "2018-01-01",
           "actual": 46.8,
-          "backcast": 52.255172422309805,
+          "backcast": 52.2551724079301,
           "mean": null,
           "std": null
         },
         {
           "date": "2018-02-01",
           "actual": 46.5,
-          "backcast": 46.82843146156095,
+          "backcast": 46.828431369338766,
           "mean": null,
           "std": null
         },
         {
           "date": "2018-03-01",
           "actual": 50.9,
-          "backcast": 46.52682926935185,
+          "backcast": 46.52682926525347,
           "mean": null,
           "std": null
         },
         {
           "date": "2018-04-01",
           "actual": 50.1,
-          "backcast": 50.94805820586124,
+          "backcast": 50.94805824734943,
           "mean": null,
           "std": null
         },
         {
           "date": "2018-05-01",
           "actual": 46.2,
-          "backcast": 50.14396138716832,
+          "backcast": 50.14396134799775,
           "mean": null,
           "std": null
         },
         {
           "date": "2018-06-01",
           "actual": 47.2,
-          "backcast": 46.22500005793108,
+          "backcast": 46.22499999717076,
           "mean": null,
           "std": null
         },
         {
           "date": "2018-07-01",
           "actual": 45.9,
-          "backcast": 47.229665054569566,
+          "backcast": 47.22966506851256,
           "mean": null,
           "std": null
         },
         {
           "date": "2018-08-01",
           "actual": 46.7,
-          "backcast": 45.923333345020104,
+          "backcast": 45.923333330686205,
           "mean": null,
           "std": null
         },
         {
           "date": "2018-09-01",
           "actual": 45.6,
-          "backcast": 46.727014200207485,
+          "backcast": 46.72701421503132,
           "mean": null,
           "std": null
         },
         {
           "date": "2018-10-01",
           "actual": 46.7,
-          "backcast": 45.6216981189835,
+          "backcast": 45.621698110735935,
           "mean": null,
           "std": null
         },
         {
           "date": "2018-11-01",
           "actual": 48.2,
-          "backcast": 46.72676054031142,
+          "backcast": 46.7267605604546,
           "mean": null,
           "std": null
         },
         {
           "date": "2018-12-01",
           "actual": 47.9,
-          "backcast": 48.23364484107887,
+          "backcast": 48.23364485627272,
           "mean": null,
           "std": null
         },
         {
           "date": "2019-01-01",
           "actual": 43.5,
-          "backcast": 47.93209303219851,
+          "backcast": 47.932093019872745,
           "mean": null,
           "std": null
         },
         {
           "date": "2019-02-01",
           "actual": 46.1,
-          "backcast": 43.51157411828537,
+          "backcast": 43.51157407255292,
           "mean": null,
           "std": null
         },
         {
           "date": "2019-03-01",
           "actual": 46.6,
-          "backcast": 46.12350225069196,
+          "backcast": 46.12350230156722,
           "mean": null,
           "std": null
         },
         {
           "date": "2019-04-01",
           "actual": 47.2,
-          "backcast": 46.625688058879625,
+          "backcast": 46.625688070632584,
           "mean": null,
           "std": null
         },
         {
           "date": "2019-05-01",
           "actual": 44.8,
-          "backcast": 47.228310490536785,
+          "backcast": 47.22831049930301,
           "mean": null,
           "std": null
         },
         {
           "date": "2019-06-01",
           "actual": 43.0,
-          "backcast": 44.81727274711277,
+          "backcast": 44.81727272527089,
           "mean": null,
           "std": null
         },
         {
           "date": "2019-07-01",
           "actual": 40.9,
-          "backcast": 43.00904976949239,
+          "backcast": 43.00904977247598,
           "mean": null,
           "std": null
         },
         {
           "date": "2019-08-01",
           "actual": 42.7,
-          "backcast": 40.899549533995746,
+          "backcast": 40.899549549093614,
           "mean": null,
           "std": null
         },
         {
           "date": "2019-09-01",
           "actual": 46.4,
-          "backcast": 42.70762325174849,
+          "backcast": 42.70762331724123,
           "mean": null,
           "std": null
         },
         {
           "date": "2019-10-01",
           "actual": 34.2,
-          "backcast": 46.424107073653545,
+          "backcast": 46.42410714031909,
           "mean": null,
           "std": null
         },
         {
           "date": "2019-11-01",
           "actual": 38.9,
-          "backcast": 34.16977787841947,
+          "backcast": 34.16977777982851,
           "mean": null,
           "std": null
         },
         {
           "date": "2019-12-01",
           "actual": 40.0,
-          "backcast": 38.89070781982133,
+          "backcast": 38.89070796489155,
           "mean": null,
           "std": null
         },
         {
           "date": "2020-01-01",
           "actual": 40.5,
-          "backcast": 39.995594638477016,
+          "backcast": 39.995594713539845,
           "mean": null,
           "std": null
         },
         {
           "date": "2020-02-01",
           "actual": 26.0,
-          "backcast": 40.49780695674771,
+          "backcast": 40.497807017245684,
           "mean": null,
           "std": null
         },
         {
           "date": "2020-03-01",
           "actual": 14.7,
-          "backcast": 25.934497890296537,
+          "backcast": 25.934497821474917,
           "mean": null,
           "std": null
         },
         {
           "date": "2020-04-01",
           "actual": 9.5,
-          "backcast": 14.5856521031777,
+          "backcast": 14.585652182736267,
           "mean": null,
           "std": null
         },
         {
           "date": "2020-05-01",
           "actual": 16.6,
-          "backcast": 9.363636150042938,
+          "backcast": 9.363636374193895,
           "mean": null,
           "std": null
         },
         {
           "date": "2020-06-01",
           "actual": 42.4,
-          "backcast": 16.494827227008198,
+          "backcast": 16.49482759422376,
           "mean": null,
           "std": null
         },
         {
           "date": "2020-07-01",
           "actual": 43.7,
-          "backcast": 42.406008125805634,
+          "backcast": 42.406008582849154,
           "mean": null,
           "std": null
         },
         {
           "date": "2020-08-01",
           "actual": 44.6,
-          "backcast": 43.71153842561146,
+          "backcast": 43.71153846026789,
           "mean": null,
           "std": null
         },
         {
           "date": "2020-09-01",
           "actual": 49.4,
-          "backcast": 44.61531912719607,
+          "backcast": 44.61531914737556,
           "mean": null,
           "std": null
         },
         {
           "date": "2020-10-01",
           "actual": 54.0,
-          "backcast": 49.43559317331106,
+          "backcast": 49.43559321721181,
           "mean": null,
           "std": null
         },
         {
           "date": "2020-11-01",
           "actual": 45.0,
-          "backcast": 54.05485231532334,
+          "backcast": 54.054852316078524,
           "mean": null,
           "std": null
         },
         {
           "date": "2020-12-01",
           "actual": 34.1,
-          "backcast": 45.016806868567286,
+          "backcast": 45.016806721020224,
           "mean": null,
           "std": null
         },
         {
           "date": "2021-01-01",
           "actual": 26.3,
-          "backcast": 34.071129792027314,
+          "backcast": 34.07112970891452,
           "mean": null,
           "std": null
         },
         {
           "date": "2021-02-01",
           "actual": 38.7,
-          "backcast": 26.238749966889333,
+          "backcast": 26.238750004229892,
           "mean": null,
           "std": null
         },
         {
           "date": "2021-03-01",
           "actual": 48.9,
-          "backcast": 38.69045616719817,
+          "backcast": 38.69045643188441,
           "mean": null,
           "std": null
         },
         {
           "date": "2021-04-01",
           "actual": 36.6,
-          "backcast": 48.9326444889865,
+          "backcast": 48.93264462532139,
           "mean": null,
           "std": null
         },
         {
           "date": "2021-05-01",
           "actual": 32.8,
-          "backcast": 36.581893135464064,
+          "backcast": 36.58189300508302,
           "mean": null,
           "std": null
         },
         {
           "date": "2021-06-01",
           "actual": 42.9,
-          "backcast": 32.76639339874283,
+          "backcast": 32.76639344471639,
           "mean": null,
           "std": null
         },
         {
           "date": "2021-07-01",
           "actual": 46.3,
-          "backcast": 42.90775491405091,
+          "backcast": 42.907755101129936,
           "mean": null,
           "std": null
         },
         {
           "date": "2021-08-01",
           "actual": 30.0,
-          "backcast": 46.321544669745265,
+          "backcast": 46.321544713550445,
           "mean": null,
           "std": null
         },
         {
           "date": "2021-09-01",
           "actual": 41.4,
-          "backcast": 29.955465727699142,
+          "backcast": 29.955465589866897,
           "mean": null,
           "std": null
         },
         {
           "date": "2021-10-01",
           "actual": 56.1,
-          "backcast": 41.401612681215006,
+          "backcast": 41.401612902770516,
           "mean": null,
           "std": null
         },
         {
           "date": "2021-11-01",
           "actual": 58.3,
-          "backcast": 56.16064242396791,
+          "backcast": 56.160642565686565,
           "mean": null,
           "std": null
         },
         {
           "date": "2021-12-01",
           "actual": 59.2,
-          "backcast": 58.369200082122504,
+          "backcast": 58.369199994829906,
           "mean": null,
           "std": null
         },
         {
           "date": "2022-01-01",
           "actual": 32.2,
-          "backcast": 59.27251007108678,
+          "backcast": 59.27250995478151,
           "mean": null,
           "std": null
         },
         {
           "date": "2022-02-01",
           "actual": 32.6,
-          "backcast": 32.16507969912226,
+          "backcast": 32.16507936708432,
           "mean": null,
           "std": null
         },
         {
           "date": "2022-03-01",
           "actual": 49.0,
-          "backcast": 32.56679829780782,
+          "backcast": 32.56679842084904,
           "mean": null,
           "std": null
         },
         {
           "date": "2022-04-01",
           "actual": 51.0,
-          "backcast": 49.03149582355263,
+          "backcast": 49.03149606049901,
           "mean": null,
           "std": null
         },
         {
           "date": "2022-05-01",
           "actual": 53.7,
-          "backcast": 51.03921570624727,
+          "backcast": 51.03921568327694,
           "mean": null,
           "std": null
         },
         {
           "date": "2022-06-01",
           "actual": 52.7,
-          "backcast": 53.74960940746901,
+          "backcast": 53.74960937132483,
           "mean": null,
           "std": null
         },
         {
           "date": "2022-07-01",
           "actual": 41.8,
-          "backcast": 52.745525376375625,
+          "backcast": 52.74552528843702,
           "mean": null,
           "std": null
         },
         {
           "date": "2022-08-01",
           "actual": 42.8,
-          "backcast": 41.803100924110524,
+          "backcast": 41.80310077458398,
           "mean": null,
           "std": null
         },
         {
           "date": "2022-09-01",
           "actual": 49.4,
-          "backcast": 42.8069497656777,
+          "backcast": 42.80694980609179,
           "mean": null,
           "std": null
         },
         {
           "date": "2022-10-01",
           "actual": 51.6,
-          "backcast": 49.432307618819344,
+          "backcast": 49.43230768982515,
           "mean": null,
           "std": null
         },
         {
           "date": "2022-11-01",
           "actual": 49.3,
-          "backcast": 51.640613047333595,
+          "backcast": 51.640613023818965,
           "mean": null,
           "std": null
         },
         {
           "date": "2022-12-01",
           "actual": 49.2,
-          "backcast": 49.331679463025,
+          "backcast": 49.33167938688779,
           "mean": null,
           "std": null
         },
         {
           "date": "2023-01-01",
           "actual": 46.1,
-          "backcast": 49.23117874266042,
+          "backcast": 49.23117870483942,
           "mean": null,
           "std": null
         },
         {
           "date": "2023-02-01",
           "actual": 51.5,
-          "backcast": 46.11931823768522,
+          "backcast": 46.11931818017863,
           "mean": null,
           "std": null
         },
         {
           "date": "2023-03-01",
           "actual": 56.0,
-          "backcast": 51.53962260615558,
+          "backcast": 51.53962263862574,
           "mean": null,
           "std": null
         },
         {
           "date": "2023-04-01",
           "actual": 56.6,
-          "backcast": 56.05639099972133,
+          "backcast": 56.056390973547956,
           "mean": null,
           "std": null
         },
         {
           "date": "2023-05-01",
           "actual": 54.9,
-          "backcast": 56.65842705884456,
+          "backcast": 56.65842696228843,
           "mean": null,
           "std": null
         },
         {
           "date": "2023-06-01",
           "actual": 53.5,
-          "backcast": 54.95186578539835,
+          "backcast": 54.95186566804675,
           "mean": null,
           "std": null
         },
         {
           "date": "2023-07-01",
           "actual": 54.3,
-          "backcast": 53.54646849581424,
+          "backcast": 53.54646839822612,
           "mean": null,
           "std": null
         },
         {
           "date": "2023-08-01",
           "actual": 53.5,
-          "backcast": 54.34925932377217,
+          "backcast": 54.349259255845716,
           "mean": null,
           "std": null
         },
         {
           "date": "2023-09-01",
           "actual": 50.3,
-          "backcast": 53.54612554400951,
+          "backcast": 53.54612545803693,
           "mean": null,
           "std": null
         },
         {
           "date": "2023-10-01",
           "actual": 49.7,
-          "backcast": 50.33419126734717,
+          "backcast": 50.334191173956064,
           "mean": null,
           "std": null
         },
         {
           "date": "2023-11-01",
           "actual": 49.8,
-          "backcast": 49.73186817275771,
+          "backcast": 49.731868129495815,
           "mean": null,
           "std": null
         },
         {
           "date": "2023-12-01",
           "actual": 50.8,
-          "backcast": 49.832116818036006,
+          "backcast": 49.83211678594327,
           "mean": null,
           "std": null
         },
         {
           "date": "2024-01-01",
           "actual": 46.3,
-          "backcast": 50.83563638776448,
+          "backcast": 50.835636361068595,
           "mean": null,
           "std": null
         },
         {
           "date": "2024-02-01",
           "actual": 49.6,
-          "backcast": 46.31920296951403,
+          "backcast": 46.31920289691105,
           "mean": null,
           "std": null
         },
         {
           "date": "2024-03-01",
           "actual": 52.5,
-          "backcast": 49.63104690445112,
+          "backcast": 49.63104692911748,
           "mean": null,
           "std": null
         },
         {
           "date": "2024-04-01",
           "actual": 49.8,
-          "backcast": 52.54136691497067,
+          "backcast": 52.54136690362651,
           "mean": null,
           "std": null
         },
         {
           "date": "2024-05-01",
           "actual": 46.4,
-          "backcast": 49.83154129316344,
+          "backcast": 49.83154121633469,
           "mean": null,
           "std": null
         },
         {
           "date": "2024-06-01",
           "actual": 47.2,
-          "backcast": 46.419285765675525,
+          "backcast": 46.419285712650755,
           "mean": null,
           "std": null
         },
         {
           "date": "2024-07-01",
           "actual": 48.0,
-          "backcast": 47.222064045867086,
+          "backcast": 47.22206405516158,
           "mean": null,
           "std": null
         },
         {
           "date": "2024-08-01",
           "actual": 48.4,
-          "backcast": 48.02482269189945,
+          "backcast": 48.02482269311803,
           "mean": null,
           "std": null
         },
         {
           "date": "2024-09-01",
           "actual": 46.7,
-          "backcast": 48.42614841727562,
+          "backcast": 48.42614840791397,
           "mean": null,
           "std": null
         },
         {
           "date": "2024-10-01",
           "actual": 45.5,
-          "backcast": 46.72007044731945,
+          "backcast": 46.72007042087767,
           "mean": null,
           "std": null
         },
         {
           "date": "2024-11-01",
           "actual": 48.2,
-          "backcast": 45.5157894774983,
+          "backcast": 45.51578947225233,
           "mean": null,
           "std": null
         },
         {
           "date": "2024-12-01",
           "actual": 49.2,
-          "backcast": 48.22517479148392,
+          "backcast": 48.22517482326995,
           "mean": null,
           "std": null
         },
         {
           "date": "2025-01-01",
           "actual": 45.0,
-          "backcast": 49.22857143348878,
+          "backcast": 49.22857142650227,
           "mean": null,
           "std": null
         },
         {
           "date": "2025-02-01",
           "actual": 43.9,
-          "backcast": 45.01388893675006,
+          "backcast": 45.013888887560164,
           "mean": null,
           "std": null
         },
         {
           "date": "2025-03-01",
           "actual": 47.7,
-          "backcast": 43.91003458636325,
+          "backcast": 43.910034600942026,
           "mean": null,
           "std": null
         },
         {
           "date": "2025-04-01",
           "actual": 44.0,
-          "backcast": 47.72310339040973,
+          "backcast": 47.72310344650575,
           "mean": null,
           "std": null
         },
         {
           "date": "2025-05-01",
           "actual": 44.8,
-          "backcast": 44.010309306885816,
+          "backcast": 44.01030927720708,
           "mean": null,
           "std": null
         },
         {
           "date": "2025-06-01",
           "actual": 44.4,
-          "backcast": 44.813013660207204,
+          "backcast": 44.813013697360375,
           "mean": null,
           "std": null
         },
         {
           "date": "2025-07-01",
           "actual": 45.1,
-          "backcast": 44.411604072950404,
+          "backcast": 44.41160409436476,
           "mean": null,
           "std": null
         },
         {
           "date": "2025-08-01",
           "actual": 46.0,
-          "backcast": 45.1139455446283,
+          "backcast": 45.11394557692686,
           "mean": null,
           "std": null
         },
         {
           "date": "2025-09-01",
           "actual": 45.8,
-          "backcast": 46.01694912515742,
+          "backcast": 46.016949151102686,
           "mean": null,
           "std": null
         },
         {
           "date": "2025-10-01",
           "actual": 47.8,
-          "backcast": 45.81621620498144,
+          "backcast": 45.816216214815256,
           "mean": null,
           "std": null
         },
         {
           "date": "2025-11-01",
           "actual": 47.9,
-          "backcast": 47.82289559624368,
+          "backcast": 47.822895621194974,
           "mean": null,
           "std": null
         },
         {
           "date": "2025-12-01",
           "actual": 48.4,
-          "backcast": 47.923154368429984,
+          "backcast": 47.92315436070975,
           "mean": null,
           "std": null
         },
         {
           "date": "2026-01-01",
           "actual": 44.4,
-          "backcast": 48.424749168347894,
+          "backcast": 48.42474916210781,
           "mean": null,
           "std": null
         },
         {
           "date": "2026-02-01",
           "actual": 47.7,
-          "backcast": 44.41133336928296,
+          "backcast": 44.41133333215963,
           "mean": null,
           "std": null
         },
         {
           "date": "2026-03-01",
           "actual": 44.6,
-          "backcast": 47.7222590859015,
+          "backcast": 47.7222591345653,
           "mean": null,
           "std": null
         },
         {
           "date": "2026-04-01",
           "actual": 41.6,
-          "backcast": 44.611920552452204,
+          "backcast": 44.611920528606326,
           "mean": null,
           "std": null
         },
         {
           "date": "2026-05-01",
           "actual": 43.7,
-          "backcast": 41.6019801858779,
+          "backcast": 41.601980197252885,
           "mean": null,
           "std": null
         },
         {
           "date": "2026-06-01",
           "actual": 42.9,
-          "backcast": 43.70888150473546,
+          "backcast": 43.708881577891106,
           "mean": null,
           "std": null
         },
         {
           "date": "2026-07-01",
           "actual": 45.4,
-          "backcast": 42.90622947374356,
+          "backcast": 42.90622950725495,
           "mean": null,
           "std": null
         },
         {
           "date": "2026-08-01",
           "actual": 45.5,
-          "backcast": 45.41437902314281,
+          "backcast": 45.41437908369202,
           "mean": null,
           "std": null
         },
         {
           "date": "2026-09-01",
           "actual": 45.9,
-          "backcast": 45.51465795988509,
+          "backcast": 45.51465797917381,
           "mean": null,
           "std": null
         },
         {
           "date": "2026-10-01",
-          "actual": null,
-          "backcast": null,
-          "mean": 45.915909069695395,
-          "std": 4.8228805629354845
+          "actual": 45.6,
+          "backcast": 45.915909089580566,
+          "mean": null,
+          "std": null
         },
         {
           "date": "2026-11-01",
           "actual": null,
           "backcast": null,
-          "mean": 45.93181814580822,
-          "std": 6.8316107104922885
+          "mean": 45.61488673010819,
+          "std": 4.815138280213576
         },
         {
           "date": "2026-12-01",
           "actual": null,
           "backcast": null,
-          "mean": 45.94772722192105,
-          "std": 8.380464468395898
+          "mean": 45.629773460216335,
+          "std": 6.820608297343188
         },
         {
           "date": "2027-01-01",
           "actual": null,
           "backcast": null,
-          "mean": 45.963636298033876,
-          "std": 9.692472148452078
+          "mean": 45.64466019032448,
+          "std": 8.366924325263298
         },
         {
           "date": "2027-02-01",
           "actual": null,
           "backcast": null,
-          "mean": 45.9795453741467,
-          "std": 10.853865663085712
+          "mean": 45.659546920432625,
+          "std": 9.676762475865418
         },
         {
           "date": "2027-03-01",
           "actual": null,
           "backcast": null,
-          "mean": 45.99545445025953,
-          "std": 11.908792346942668
+          "mean": 45.67443365054077,
+          "std": 10.836218233071014
         },
         {
           "date": "2027-04-01",
           "actual": null,
           "backcast": null,
-          "mean": 46.01136352637236,
-          "std": 12.883432087163953
+          "mean": 45.689320380648915,
+          "std": 11.889369344334659
         },
         {
           "date": "2027-05-01",
           "actual": null,
           "backcast": null,
-          "mean": 46.02727260248518,
-          "std": 13.794812843362037
+          "mean": 45.70420711075706,
+          "std": 12.862354584140503
         },
         {
           "date": "2027-06-01",
           "actual": null,
           "backcast": null,
-          "mean": 46.04318167859801,
-          "std": 14.65474163143931
+          "mean": 45.719093840865206,
+          "std": 13.772175271948075
         },
         {
           "date": "2027-07-01",
           "actual": null,
           "backcast": null,
-          "mean": 46.05909075471084,
-          "std": 15.47179999393436
+          "mean": 45.73398057097335,
+          "std": 14.630620021904377
         },
         {
           "date": "2027-08-01",
           "actual": null,
           "backcast": null,
-          "mean": 46.074999830823664,
-          "std": 16.252454882040603
+          "mean": 45.748867301081496,
+          "std": 15.446257053425109
         },
         {
           "date": "2027-09-01",
           "actual": null,
           "backcast": null,
-          "mean": 46.09090890693649,
-          "std": 17.001721566088346
+          "mean": 45.76375403118964,
+          "std": 16.225543316841996
         },
         {
           "date": "2027-10-01",
           "actual": null,
           "backcast": null,
-          "mean": 46.10681798304932,
-          "std": 17.72358131449653
+          "mean": 45.77864076129779,
+          "std": 16.97348635737789
         },
         {
           "date": "2027-11-01",
           "actual": null,
           "backcast": null,
-          "mean": 46.122727059162145,
-          "std": 18.421256333384953
+          "mean": 45.79352749140593,
+          "std": 17.694061335732627
         }
       ]
     },
@@ -1899,942 +1892,935 @@
       "unit": "di",
       "points": [
         {
-          "date": "2016-10-01",
-          "actual": 47.9,
-          "backcast": 47.50159574468192,
-          "mean": null,
-          "std": null
-        },
-        {
           "date": "2016-11-01",
           "actual": 47.7,
-          "backcast": 47.903703703547095,
+          "backcast": 47.903703703578906,
           "mean": null,
           "std": null
         },
         {
           "date": "2016-12-01",
           "actual": 47.6,
-          "backcast": 47.702631578871106,
+          "backcast": 47.70263157891838,
           "mean": null,
           "std": null
         },
         {
           "date": "2017-01-01",
           "actual": 48.9,
-          "backcast": 47.60209424080134,
+          "backcast": 47.60209424084284,
           "mean": null,
           "std": null
         },
         {
           "date": "2017-02-01",
           "actual": 51.2,
-          "backcast": 48.9088541661376,
+          "backcast": 48.90885416616023,
           "mean": null,
           "std": null
         },
         {
           "date": "2017-03-01",
           "actual": 48.8,
-          "backcast": 51.220725387216476,
+          "backcast": 51.22072538725531,
           "mean": null,
           "std": null
         },
         {
           "date": "2017-04-01",
           "actual": 49.9,
-          "backcast": 48.80824742219741,
+          "backcast": 48.808247422339946,
           "mean": null,
           "std": null
         },
         {
           "date": "2017-05-01",
           "actual": 50.7,
-          "backcast": 49.913846152967736,
+          "backcast": 49.9138461530168,
           "mean": null,
           "std": null
         },
         {
           "date": "2017-06-01",
           "actual": 50.7,
-          "backcast": 50.717857141700605,
+          "backcast": 50.71785714177665,
           "mean": null,
           "std": null
         },
         {
           "date": "2017-07-01",
           "actual": 49.2,
-          "backcast": 50.717766496317594,
+          "backcast": 50.7177664964195,
           "mean": null,
           "std": null
         },
         {
           "date": "2017-08-01",
           "actual": 49.1,
-          "backcast": 49.210101009493314,
+          "backcast": 49.210101009611115,
           "mean": null,
           "std": null
         },
         {
           "date": "2017-09-01",
           "actual": 49.4,
-          "backcast": 49.1095477381268,
+          "backcast": 49.10954773819494,
           "mean": null,
           "std": null
         },
         {
           "date": "2017-10-01",
           "actual": 53.1,
-          "backcast": 49.41099999933732,
+          "backcast": 49.41099999939827,
           "mean": null,
           "std": null
         },
         {
           "date": "2017-11-01",
           "actual": 50.6,
-          "backcast": 53.129353231933166,
+          "backcast": 53.12935323196314,
           "mean": null,
           "std": null
         },
         {
           "date": "2017-12-01",
           "actual": 50.1,
-          "backcast": 50.61683168211752,
+          "backcast": 50.616831682297004,
           "mean": null,
           "std": null
         },
         {
           "date": "2018-01-01",
           "actual": 52.1,
-          "backcast": 50.11428571340888,
+          "backcast": 50.114285713509204,
           "mean": null,
           "std": null
         },
         {
           "date": "2018-02-01",
           "actual": 52.7,
-          "backcast": 52.12401960633091,
+          "backcast": 52.12401960639247,
           "mean": null,
           "std": null
         },
         {
           "date": "2018-03-01",
           "actual": 50.0,
-          "backcast": 52.72682926660482,
+          "backcast": 52.72682926672581,
           "mean": null,
           "std": null
         },
         {
           "date": "2018-04-01",
           "actual": 50.7,
-          "backcast": 50.01359223218469,
+          "backcast": 50.013592232352714,
           "mean": null,
           "std": null
         },
         {
           "date": "2018-05-01",
           "actual": 50.2,
-          "backcast": 50.71690821152715,
+          "backcast": 50.71690821159686,
           "mean": null,
           "std": null
         },
         {
           "date": "2018-06-01",
           "actual": 50.7,
-          "backcast": 50.21442307605243,
+          "backcast": 50.21442307614987,
           "mean": null,
           "std": null
         },
         {
           "date": "2018-07-01",
           "actual": 48.1,
-          "backcast": 50.716746410470726,
+          "backcast": 50.716746410545625,
           "mean": null,
           "std": null
         },
         {
           "date": "2018-08-01",
           "actual": 49.8,
-          "backcast": 48.10428571405427,
+          "backcast": 48.1042857141713,
           "mean": null,
           "std": null
         },
         {
           "date": "2018-09-01",
           "actual": 50.1,
-          "backcast": 49.812322274155,
+          "backcast": 49.81232227416779,
           "mean": null,
           "std": null
         },
         {
           "date": "2018-10-01",
           "actual": 50.2,
-          "backcast": 50.11367924447693,
+          "backcast": 50.113679244543015,
           "mean": null,
           "std": null
         },
         {
           "date": "2018-11-01",
           "actual": 50.4,
-          "backcast": 50.21408450621538,
+          "backcast": 50.21408450628984,
           "mean": null,
           "std": null
         },
         {
           "date": "2018-12-01",
           "actual": 46.7,
-          "backcast": 50.414953270152836,
+          "backcast": 50.41495327022801,
           "mean": null,
           "std": null
         },
         {
           "date": "2019-01-01",
           "actual": 50.4,
-          "backcast": 46.69767441876201,
+          "backcast": 46.697674418878734,
           "mean": null,
           "std": null
         },
         {
           "date": "2019-02-01",
           "actual": 50.1,
-          "backcast": 50.41481481396056,
+          "backcast": 50.41481481391832,
           "mean": null,
           "std": null
         },
         {
           "date": "2019-03-01",
           "actual": 48.5,
-          "backcast": 50.113364054534,
+          "backcast": 50.11336405461767,
           "mean": null,
           "std": null
         },
         {
           "date": "2019-04-01",
           "actual": 49.2,
-          "backcast": 48.5059633024187,
+          "backcast": 48.50596330250661,
           "mean": null,
           "std": null
         },
         {
           "date": "2019-05-01",
           "actual": 47.1,
-          "backcast": 49.2091324195775,
+          "backcast": 49.2091324196051,
           "mean": null,
           "std": null
         },
         {
           "date": "2019-06-01",
           "actual": 46.9,
-          "backcast": 47.099545454578646,
+          "backcast": 47.099545454648414,
           "mean": null,
           "std": null
         },
         {
           "date": "2019-07-01",
           "actual": 43.5,
-          "backcast": 46.898642534020496,
+          "backcast": 46.898642534021825,
           "mean": null,
           "std": null
         },
         {
           "date": "2019-08-01",
           "actual": 37.5,
-          "backcast": 43.48333333427025,
+          "backcast": 43.48333333429539,
           "mean": null,
           "std": null
         },
         {
           "date": "2019-09-01",
           "actual": 35.4,
-          "backcast": 37.45650224456672,
+          "backcast": 37.45650224453205,
           "mean": null,
           "std": null
         },
         {
           "date": "2019-10-01",
           "actual": 44.2,
-          "backcast": 35.347321431476985,
+          "backcast": 35.34732143126209,
           "mean": null,
           "std": null
         },
         {
           "date": "2019-11-01",
           "actual": 46.4,
-          "backcast": 44.18666666742821,
+          "backcast": 44.18666666706937,
           "mean": null,
           "std": null
         },
         {
           "date": "2019-12-01",
           "actual": 44.6,
-          "backcast": 46.396460177224014,
+          "backcast": 46.396460177141336,
           "mean": null,
           "std": null
         },
         {
           "date": "2020-01-01",
           "actual": 43.4,
-          "backcast": 44.588546256158835,
+          "backcast": 44.58854625616514,
           "mean": null,
           "std": null
         },
         {
           "date": "2020-02-01",
           "actual": 25.9,
-          "backcast": 43.38333333425689,
+          "backcast": 43.383333334213546,
           "mean": null,
           "std": null
         },
         {
           "date": "2020-03-01",
           "actual": 19.3,
-          "backcast": 25.806986904459148,
+          "backcast": 25.80698690452136,
           "mean": null,
           "std": null
         },
         {
           "date": "2020-04-01",
           "actual": 19.8,
-          "backcast": 19.178695658507312,
+          "backcast": 19.17869565804273,
           "mean": null,
           "std": null
         },
         {
           "date": "2020-05-01",
           "actual": 40.0,
-          "backcast": 19.681385287553933,
+          "backcast": 19.68138528687055,
           "mean": null,
           "std": null
         },
         {
           "date": "2020-06-01",
           "actual": 46.6,
-          "backcast": 39.96896551895694,
+          "backcast": 39.96896551813474,
           "mean": null,
           "std": null
         },
         {
           "date": "2020-07-01",
           "actual": 34.9,
-          "backcast": 46.59742489298823,
+          "backcast": 46.59742489279103,
           "mean": null,
           "std": null
         },
         {
           "date": "2020-08-01",
           "actual": 40.7,
-          "backcast": 34.847435900194746,
+          "backcast": 34.84743590030954,
           "mean": null,
           "std": null
         },
         {
           "date": "2020-09-01",
           "actual": 47.2,
-          "backcast": 40.67234042705822,
+          "backcast": 40.672340426739495,
           "mean": null,
           "std": null
         },
         {
           "date": "2020-10-01",
           "actual": 48.4,
-          "backcast": 47.20000000017796,
+          "backcast": 47.200000000005055,
           "mean": null,
           "std": null
         },
         {
           "date": "2020-11-01",
           "actual": 34.4,
-          "backcast": 48.40506329107336,
+          "backcast": 48.405063291108675,
           "mean": null,
           "std": null
         },
         {
           "date": "2020-12-01",
           "actual": 34.7,
-          "backcast": 34.346218490125146,
+          "backcast": 34.34621849030389,
           "mean": null,
           "std": null
         },
         {
           "date": "2021-01-01",
           "actual": 41.0,
-          "backcast": 34.64769874741902,
+          "backcast": 34.64769874712991,
           "mean": null,
           "std": null
         },
         {
           "date": "2021-02-01",
           "actual": 53.5,
-          "backcast": 40.97416666807362,
+          "backcast": 40.974166667751625,
           "mean": null,
           "std": null
         },
         {
           "date": "2021-03-01",
           "actual": 48.2,
-          "backcast": 53.526141077847505,
+          "backcast": 53.5261410776484,
           "mean": null,
           "std": null
         },
         {
           "date": "2021-04-01",
           "actual": 40.3,
-          "backcast": 48.20413223142036,
+          "backcast": 48.20413223167493,
           "mean": null,
           "std": null
         },
         {
           "date": "2021-05-01",
           "actual": 46.5,
-          "backcast": 40.27160493975169,
+          "backcast": 40.27160493988326,
           "mean": null,
           "std": null
         },
         {
           "date": "2021-06-01",
           "actual": 52.4,
-          "backcast": 46.49713114787803,
+          "backcast": 46.49713114770437,
           "mean": null,
           "std": null
         },
         {
           "date": "2021-07-01",
           "actual": 45.6,
-          "backcast": 52.42122448907027,
+          "backcast": 52.42122448906422,
           "mean": null,
           "std": null
         },
         {
           "date": "2021-08-01",
           "actual": 40.3,
-          "backcast": 45.5934959354446,
+          "backcast": 45.593495935679584,
           "mean": null,
           "std": null
         },
         {
           "date": "2021-09-01",
           "actual": 56.8,
-          "backcast": 40.27206477873437,
+          "backcast": 40.272064778776695,
           "mean": null,
           "std": null
         },
         {
           "date": "2021-10-01",
           "actual": 58.5,
-          "backcast": 56.83870967598166,
+          "backcast": 56.838709675741924,
           "mean": null,
           "std": null
         },
         {
           "date": "2021-11-01",
           "actual": 54.7,
-          "backcast": 58.545381524391615,
+          "backcast": 58.545381524690605,
           "mean": null,
           "std": null
         },
         {
           "date": "2021-12-01",
           "actual": 48.4,
-          "backcast": 54.72999999893429,
+          "backcast": 54.729999999311175,
           "mean": null,
           "std": null
         },
         {
           "date": "2022-01-01",
           "actual": 42.5,
-          "backcast": 48.40478087647012,
+          "backcast": 48.40478087675678,
           "mean": null,
           "std": null
         },
         {
           "date": "2022-02-01",
           "actual": 46.3,
-          "backcast": 42.48134920727817,
+          "backcast": 42.48134920738935,
           "mean": null,
           "std": null
         },
         {
           "date": "2022-03-01",
           "actual": 49.2,
-          "backcast": 46.2964426880658,
+          "backcast": 46.29644268795796,
           "mean": null,
           "std": null
         },
         {
           "date": "2022-04-01",
           "actual": 48.4,
-          "backcast": 49.207874015611665,
+          "backcast": 49.20787401561398,
           "mean": null,
           "std": null
         },
         {
           "date": "2022-05-01",
           "actual": 51.7,
-          "backcast": 48.404705882341396,
+          "backcast": 48.40470588244467,
           "mean": null,
           "std": null
         },
         {
           "date": "2022-06-01",
           "actual": 50.1,
-          "backcast": 51.71757812448965,
+          "backcast": 51.71757812454712,
           "mean": null,
           "std": null
         },
         {
           "date": "2022-07-01",
           "actual": 41.7,
-          "backcast": 50.11128404642519,
+          "backcast": 50.11128404660074,
           "mean": null,
           "std": null
         },
         {
           "date": "2022-08-01",
           "actual": 47.0,
-          "backcast": 41.67868217150886,
+          "backcast": 41.67868217167585,
           "mean": null,
           "std": null
         },
         {
           "date": "2022-09-01",
           "actual": 50.0,
-          "backcast": 46.999227799423174,
+          "backcast": 46.999227799282004,
           "mean": null,
           "std": null
         },
         {
           "date": "2022-10-01",
           "actual": 48.6,
-          "backcast": 50.01076923053838,
+          "backcast": 50.010769230558566,
           "mean": null,
           "std": null
         },
         {
           "date": "2022-11-01",
           "actual": 45.6,
-          "backcast": 48.60536398464111,
+          "backcast": 48.60536398476803,
           "mean": null,
           "std": null
         },
         {
           "date": "2022-12-01",
           "actual": 45.9,
-          "backcast": 45.593893130150015,
+          "backcast": 45.59389313024482,
           "mean": null,
           "std": null
         },
         {
           "date": "2023-01-01",
           "actual": 49.1,
-          "backcast": 45.895057034556835,
+          "backcast": 45.89505703455004,
           "mean": null,
           "std": null
         },
         {
           "date": "2023-02-01",
           "actual": 52.8,
-          "backcast": 49.107196969607166,
+          "backcast": 49.10719696959502,
           "mean": null,
           "std": null
         },
         {
           "date": "2023-03-01",
           "actual": 54.7,
-          "backcast": 52.82113207490107,
+          "backcast": 52.82113207497778,
           "mean": null,
           "std": null
         },
         {
           "date": "2023-04-01",
           "actual": 55.9,
-          "backcast": 54.72819548791272,
+          "backcast": 54.72819548810294,
           "mean": null,
           "std": null
         },
         {
           "date": "2023-05-01",
           "actual": 54.7,
-          "backcast": 55.932584268709405,
+          "backcast": 55.93258426895592,
           "mean": null,
           "std": null
         },
         {
           "date": "2023-06-01",
           "actual": 53.5,
-          "backcast": 54.72798507382932,
+          "backcast": 54.727985074119296,
           "mean": null,
           "std": null
         },
         {
           "date": "2023-07-01",
           "actual": 52.8,
-          "backcast": 53.52342007370403,
+          "backcast": 53.52342007395736,
           "mean": null,
           "std": null
         },
         {
           "date": "2023-08-01",
           "actual": 49.7,
-          "backcast": 52.820740740184036,
+          "backcast": 52.820740740398755,
           "mean": null,
           "std": null
         },
         {
           "date": "2023-09-01",
           "actual": 49.8,
-          "backcast": 49.70922509206198,
+          "backcast": 49.70922509226485,
           "mean": null,
           "std": null
         },
         {
           "date": "2023-10-01",
           "actual": 49.4,
-          "backcast": 49.809558823330704,
+          "backcast": 49.80955882342891,
           "mean": null,
           "std": null
         },
         {
           "date": "2023-11-01",
           "actual": 49.3,
-          "backcast": 49.408058607906895,
+          "backcast": 49.40805860800937,
           "mean": null,
           "std": null
         },
         {
           "date": "2023-12-01",
           "actual": 47.8,
-          "backcast": 49.307664233437464,
+          "backcast": 49.30766423352639,
           "mean": null,
           "std": null
         },
         {
           "date": "2024-01-01",
           "actual": 51.8,
-          "backcast": 47.80218181820722,
+          "backcast": 47.80218181829788,
           "mean": null,
           "std": null
         },
         {
           "date": "2024-02-01",
           "actual": 53.7,
-          "backcast": 51.81666666626509,
+          "backcast": 51.8166666662908,
           "mean": null,
           "std": null
         },
         {
           "date": "2024-03-01",
           "actual": 52.6,
-          "backcast": 53.723465703373726,
+          "backcast": 53.723465703525335,
           "mean": null,
           "std": null
         },
         {
           "date": "2024-04-01",
           "actual": 49.3,
-          "backcast": 52.61942445995184,
+          "backcast": 52.61942446016928,
           "mean": null,
           "std": null
         },
         {
           "date": "2024-05-01",
           "actual": 47.2,
-          "backcast": 49.30752688157675,
+          "backcast": 49.307526881767245,
           "mean": null,
           "std": null
         },
         {
           "date": "2024-06-01",
           "actual": 49.1,
-          "backcast": 47.200000000064996,
+          "backcast": 47.20000000015149,
           "mean": null,
           "std": null
         },
         {
           "date": "2024-07-01",
           "actual": 48.0,
-          "backcast": 49.10676156571711,
+          "backcast": 49.106761565727375,
           "mean": null,
           "std": null
         },
         {
           "date": "2024-08-01",
           "actual": 48.7,
-          "backcast": 48.00283687941886,
+          "backcast": 48.00283687949552,
           "mean": null,
           "std": null
         },
         {
           "date": "2024-09-01",
           "actual": 48.8,
-          "backcast": 48.70530035327838,
+          "backcast": 48.70530035331598,
           "mean": null,
           "std": null
         },
         {
           "date": "2024-10-01",
           "actual": 47.9,
-          "backcast": 48.80563380273004,
+          "backcast": 48.80563380279038,
           "mean": null,
           "std": null
         },
         {
           "date": "2024-11-01",
           "actual": 48.3,
-          "backcast": 47.902456140345045,
+          "backcast": 47.902456140410806,
           "mean": null,
           "std": null
         },
         {
           "date": "2024-12-01",
           "actual": 46.4,
-          "backcast": 48.30384615380566,
+          "backcast": 48.30384615384007,
           "mean": null,
           "std": null
         },
         {
           "date": "2025-01-01",
           "actual": 47.9,
-          "backcast": 46.39721254367622,
+          "backcast": 46.39721254372855,
           "mean": null,
           "std": null
         },
         {
           "date": "2025-02-01",
           "actual": 48.6,
-          "backcast": 47.902430555551796,
+          "backcast": 47.90243055553708,
           "mean": null,
           "std": null
         },
         {
           "date": "2025-03-01",
           "actual": 46.6,
-          "backcast": 48.60484429059671,
+          "backcast": 48.60484429063029,
           "mean": null,
           "std": null
         },
         {
           "date": "2025-04-01",
           "actual": 43.4,
-          "backcast": 46.59793103458239,
+          "backcast": 46.5979310346435,
           "mean": null,
           "std": null
         },
         {
           "date": "2025-05-01",
           "actual": 46.0,
-          "backcast": 43.38694158110496,
+          "backcast": 43.38694158110617,
           "mean": null,
           "std": null
         },
         {
           "date": "2025-06-01",
           "actual": 47.1,
-          "backcast": 45.995890411107325,
+          "backcast": 45.99589041099705,
           "mean": null,
           "std": null
         },
         {
           "date": "2025-07-01",
           "actual": 46.9,
-          "backcast": 47.09965870313734,
+          "backcast": 47.099658703112034,
           "mean": null,
           "std": null
         },
         {
           "date": "2025-08-01",
           "actual": 46.3,
-          "backcast": 46.8989795919167,
+          "backcast": 46.898979591928494,
           "mean": null,
           "std": null
         },
         {
           "date": "2025-09-01",
           "actual": 48.1,
-          "backcast": 46.29694915266458,
+          "backcast": 46.29694915267075,
           "mean": null,
           "std": null
         },
         {
           "date": "2025-10-01",
           "actual": 52.6,
-          "backcast": 48.10304054053748,
+          "backcast": 48.103040540520794,
           "mean": null,
           "std": null
         },
         {
           "date": "2025-11-01",
           "actual": 49.1,
-          "backcast": 52.618181817875104,
+          "backcast": 52.618181817911434,
           "mean": null,
           "std": null
         },
         {
           "date": "2025-12-01",
           "actual": 47.2,
-          "backcast": 49.10637583885205,
+          "backcast": 49.10637583904258,
           "mean": null,
           "std": null
         },
         {
           "date": "2026-01-01",
           "actual": 50.4,
-          "backcast": 47.200000000048355,
+          "backcast": 47.200000000123985,
           "mean": null,
           "std": null
         },
         {
           "date": "2026-02-01",
           "actual": 52.2,
-          "backcast": 50.41066666651507,
+          "backcast": 50.410666666523234,
           "mean": null,
           "std": null
         },
         {
           "date": "2026-03-01",
           "actual": 40.0,
-          "backcast": 52.21661129542126,
+          "backcast": 52.21661129553361,
           "mean": null,
           "std": null
         },
         {
           "date": "2026-04-01",
           "actual": 39.4,
-          "backcast": 39.976158940860394,
+          "backcast": 39.97615894104432,
           "mean": null,
           "std": null
         },
         {
           "date": "2026-05-01",
           "actual": 41.4,
-          "backcast": 39.37425742623716,
+          "backcast": 39.374257426015454,
           "mean": null,
           "std": null
         },
         {
           "date": "2026-06-01",
           "actual": 46.3,
-          "backcast": 41.38092105301146,
+          "backcast": 41.3809210527697,
           "mean": null,
           "std": null
         },
         {
           "date": "2026-07-01",
           "actual": 45.1,
-          "backcast": 46.29704918043995,
+          "backcast": 46.29704918026267,
           "mean": null,
           "std": null
         },
         {
           "date": "2026-08-01",
           "actual": 46.8,
-          "backcast": 45.09313725507663,
+          "backcast": 45.09313725506397,
           "mean": null,
           "std": null
         },
         {
           "date": "2026-09-01",
           "actual": 46.7,
-          "backcast": 46.79869706849099,
+          "backcast": 46.79869706843775,
           "mean": null,
           "std": null
         },
         {
           "date": "2026-10-01",
-          "actual": null,
-          "backcast": null,
-          "mean": 46.69837662346831,
-          "std": 4.125653077441703
+          "actual": 46.3,
+          "backcast": 46.698376623471944,
+          "mean": null,
+          "std": null
         },
         {
           "date": "2026-11-01",
           "actual": null,
           "backcast": null,
-          "mean": 46.69675324693662,
-          "std": 5.843987936347564
+          "mean": 46.297087378751684,
+          "std": 4.118992989934459
         },
         {
           "date": "2026-12-01",
           "actual": null,
           "backcast": null,
-          "mean": 46.695129870404934,
-          "std": 7.168929142790999
+          "mean": 46.29417475749014,
+          "std": 5.834523565070042
         },
         {
           "date": "2027-01-01",
           "actual": null,
           "backcast": null,
-          "mean": 46.693506493873244,
-          "std": 8.291264287067074
+          "mean": 46.291262136228596,
+          "std": 7.157282021959553
         },
         {
           "date": "2027-02-01",
           "actual": null,
           "backcast": null,
-          "mean": 46.691883117341554,
-          "std": 9.284759031397972
+          "mean": 46.28834951496705,
+          "std": 8.277751227399031
         },
         {
           "date": "2027-03-01",
           "actual": null,
           "backcast": null,
-          "mean": 46.690259740809864,
-          "std": 10.187178482474822
+          "mean": 46.28543689370551,
+          "std": 9.26957947017735
         },
         {
           "date": "2027-04-01",
           "actual": null,
           "backcast": null,
-          "mean": 46.688636364278175,
-          "std": 11.020917791456954
+          "mean": 46.282524272443965,
+          "std": 10.17047198784799
         },
         {
           "date": "2027-05-01",
           "actual": null,
           "backcast": null,
-          "mean": 46.687012987746485,
-          "std": 11.800543244610918
+          "mean": 46.27961165118242,
+          "std": 11.00278855962258
         },
         {
           "date": "2027-06-01",
           "actual": null,
           "backcast": null,
-          "mean": 46.685389611214795,
-          "std": 12.536154958338734
+          "mean": 46.27669902992088,
+          "std": 11.781072550938202
         },
         {
           "date": "2027-07-01",
           "actual": null,
           "backcast": null,
-          "mean": 46.683766234683105,
-          "std": 13.23509387124779
+          "mean": 46.27378640865933,
+          "std": 12.515408245190338
         },
         {
           "date": "2027-08-01",
           "actual": null,
           "backcast": null,
-          "mean": 46.682142858151416,
-          "std": 13.902892029781261
+          "mean": 46.27087378739779,
+          "std": 13.213125117387685
         },
         {
           "date": "2027-09-01",
           "actual": null,
           "backcast": null,
-          "mean": 46.680519481619726,
-          "std": 14.543839664014705
+          "mean": 46.267961166136246,
+          "std": 13.879746608724965
         },
         {
           "date": "2027-10-01",
           "actual": null,
           "backcast": null,
-          "mean": 46.678896105088036,
-          "std": 15.161342484200398
+          "mean": 46.2650485448747,
+          "std": 14.519556302030871
         },
         {
           "date": "2027-11-01",
           "actual": null,
           "backcast": null,
-          "mean": 46.677272728556346,
-          "std": 15.758156873307106
+          "mean": 46.26213592361316,
+          "std": 15.135954651890692
         }
       ]
     },
@@ -4722,840 +4708,840 @@
         {
           "date": "2016-12-01",
           "actual": 0.07769379014929734,
-          "backcast": 0.07391320952637877,
+          "backcast": 0.07390409336455343,
           "mean": null,
           "std": null
         },
         {
           "date": "2017-01-01",
           "actual": 0.1714866003237403,
-          "backcast": 0.07712697586082101,
+          "backcast": 0.07712626778811361,
           "mean": null,
           "std": null
         },
         {
           "date": "2017-02-01",
           "actual": 0.288115365778042,
-          "backcast": 0.1662470744127162,
+          "backcast": 0.16624096446632475,
           "mean": null,
           "std": null
         },
         {
           "date": "2017-03-01",
           "actual": 0.3162896922678984,
-          "backcast": 0.2819115540684849,
+          "backcast": 0.2819033499229777,
           "mean": null,
           "std": null
         },
         {
           "date": "2017-04-01",
           "actual": 0.2949874994928985,
-          "backcast": 0.3152144606689011,
+          "backcast": 0.3152118182768924,
           "mean": null,
           "std": null
         },
         {
           "date": "2017-05-01",
           "actual": 0.2039194785404983,
-          "backcast": 0.2969110680883184,
+          "backcast": 0.29691228857721386,
           "mean": null,
           "std": null
         },
         {
           "date": "2017-06-01",
           "actual": 0.3064941580001641,
-          "backcast": 0.20952208195511415,
+          "backcast": 0.20952824718744695,
           "mean": null,
           "std": null
         },
         {
           "date": "2017-07-01",
           "actual": 0.0029693216512745035,
-          "backcast": 0.30178771358020723,
+          "backcast": 0.30178182554987215,
           "mean": null,
           "std": null
         },
         {
           "date": "2017-08-01",
           "actual": 0.17506839434578159,
-          "backcast": 0.019286258320285278,
+          "backcast": 0.019305381973536727,
           "mean": null,
           "std": null
         },
         {
           "date": "2017-09-01",
           "actual": 0.12420142993035665,
-          "backcast": 0.1663407372807906,
+          "backcast": 0.1663317683824572,
           "mean": null,
           "std": null
         },
         {
           "date": "2017-10-01",
           "actual": 0.07309651207254175,
-          "backcast": 0.12650058228178732,
+          "backcast": 0.12650286217992682,
           "mean": null,
           "std": null
         },
         {
           "date": "2017-11-01",
           "actual": 0.03129658632691101,
-          "backcast": 0.07578396113893658,
+          "backcast": 0.07578761389327306,
           "mean": null,
           "std": null
         },
         {
           "date": "2017-12-01",
           "actual": 0.08048163109510598,
-          "backcast": 0.033270533794575584,
+          "backcast": 0.033273685337692156,
           "mean": null,
           "std": null
         },
         {
           "date": "2018-01-01",
           "actual": -0.013399472741188467,
-          "backcast": 0.07747368208633826,
+          "backcast": 0.07747085037744733,
           "mean": null,
           "std": null
         },
         {
           "date": "2018-02-01",
           "actual": 0.032762197402032234,
-          "backcast": -0.008995078583408138,
+          "backcast": -0.008989285706219478,
           "mean": null,
           "std": null
         },
         {
           "date": "2018-03-01",
           "actual": 0.0034870245360447694,
-          "backcast": 0.02983536940958891,
+          "backcast": 0.02983304177688005,
           "mean": null,
           "std": null
         },
         {
           "date": "2018-04-01",
           "actual": 0.03527211627218252,
-          "backcast": 0.004302880314000947,
+          "backcast": 0.004304511455063746,
           "mean": null,
           "std": null
         },
         {
           "date": "2018-05-01",
           "actual": 0.18683359613070594,
-          "backcast": 0.032977643401714885,
+          "backcast": 0.032975778328069,
           "mean": null,
           "std": null
         },
         {
           "date": "2018-06-01",
           "actual": 0.11829870934722408,
-          "backcast": 0.178265706887103,
+          "backcast": 0.17825566298919263,
           "mean": null,
           "std": null
         },
         {
           "date": "2018-07-01",
           "actual": 0.2861758652641988,
-          "backcast": 0.12159027103640538,
+          "backcast": 0.12159364490704576,
           "mean": null,
           "std": null
         },
         {
           "date": "2018-08-01",
           "actual": 0.15712974502131205,
-          "backcast": 0.2774676321139198,
+          "backcast": 0.2774571905349015,
           "mean": null,
           "std": null
         },
         {
           "date": "2018-09-01",
           "actual": 0.11996865576416882,
-          "backcast": 0.16404789154389085,
+          "backcast": 0.16405516280961843,
           "mean": null,
           "std": null
         },
         {
           "date": "2018-10-01",
           "actual": 0.12456997356595378,
-          "backcast": 0.12236425001236335,
+          "backcast": 0.12236757955042438,
           "mean": null,
           "std": null
         },
         {
           "date": "2018-11-01",
           "actual": 0.041187216008830685,
-          "backcast": 0.124349366726019,
+          "backcast": 0.12434946545677625,
           "mean": null,
           "std": null
         },
         {
           "date": "2018-12-01",
           "actual": -0.10247866544568329,
-          "backcast": 0.04544348256019905,
+          "backcast": 0.045448939764407364,
           "mean": null,
           "std": null
         },
         {
           "date": "2019-01-01",
           "actual": -0.0350623495726996,
-          "backcast": -0.09519707377712026,
+          "backcast": -0.0951871065324306,
           "mean": null,
           "std": null
         },
         {
           "date": "2019-02-01",
           "actual": -0.0932690202367975,
-          "backcast": -0.0393230004860132,
+          "backcast": -0.039326286449626185,
           "mean": null,
           "std": null
         },
         {
           "date": "2019-03-01",
           "actual": -0.010058040651489741,
-          "backcast": -0.0912912487788729,
+          "backcast": -0.09128788349243344,
           "mean": null,
           "std": null
         },
         {
           "date": "2019-04-01",
           "actual": -0.08152906719318942,
-          "backcast": -0.015398985758860227,
+          "backcast": -0.015404018863930712,
           "mean": null,
           "std": null
         },
         {
           "date": "2019-05-01",
           "actual": -0.26479946996561166,
-          "backcast": -0.07879312434914931,
+          "backcast": -0.0787890679293352,
           "mean": null,
           "std": null
         },
         {
           "date": "2019-06-01",
           "actual": -0.27870126351204527,
-          "backcast": -0.2560588585420599,
+          "backcast": -0.25604650025277037,
           "mean": null,
           "std": null
         },
         {
           "date": "2019-07-01",
           "actual": -0.3150777714185561,
-          "backcast": -0.27932731871915345,
+          "backcast": -0.2793250954827918,
           "mean": null,
           "std": null
         },
         {
           "date": "2019-08-01",
           "actual": -0.31206887532793337,
-          "backcast": -0.3151119027399187,
+          "backcast": -0.31510940710782503,
           "mean": null,
           "std": null
         },
         {
           "date": "2019-09-01",
           "actual": -0.25876983090772254,
-          "backcast": -0.31429154673880794,
+          "backcast": -0.31429155491341865,
           "mean": null,
           "std": null
         },
         {
           "date": "2019-10-01",
           "actual": -0.19320741548810683,
-          "backcast": -0.2637367651619745,
+          "backcast": -0.2637403239457961,
           "mean": null,
           "std": null
         },
         {
           "date": "2019-11-01",
           "actual": -0.19406473229889953,
-          "backcast": -0.19873034109531493,
+          "backcast": -0.1987350768532619,
           "mean": null,
           "std": null
         },
         {
           "date": "2019-12-01",
           "actual": -0.05625841549788135,
-          "backcast": -0.19583039240510944,
+          "backcast": -0.19583091847173356,
           "mean": null,
           "std": null
         },
         {
           "date": "2020-01-01",
           "actual": -0.09360777821000987,
-          "backcast": -0.06510024287624992,
+          "backcast": -0.06510928858884142,
           "mean": null,
           "std": null
         },
         {
           "date": "2020-02-01",
           "actual": -0.15079137872745385,
-          "backcast": -0.0930285930350163,
+          "backcast": -0.09302721062277894,
           "mean": null,
           "std": null
         },
         {
           "date": "2020-03-01",
           "actual": -0.35668717310561604,
-          "backcast": -0.1487897777951719,
+          "backcast": -0.14878590105878658,
           "mean": null,
           "std": null
         },
         {
           "date": "2020-04-01",
           "actual": -0.27052244685345017,
-          "backcast": -0.3470173289240588,
+          "backcast": -0.3470035618935923,
           "mean": null,
           "std": null
         },
         {
           "date": "2020-05-01",
           "actual": -0.16734190577041885,
-          "backcast": -0.2766811822760326,
+          "backcast": -0.2766853183633287,
           "mean": null,
           "std": null
         },
         {
           "date": "2020-06-01",
           "actual": -0.03576975352678069,
-          "backcast": -0.17492023928328992,
+          "backcast": -0.17492752943847958,
           "mean": null,
           "std": null
         },
         {
           "date": "2020-07-01",
           "actual": -0.049763136148894604,
-          "backcast": -0.044476785106930414,
+          "backcast": -0.044486190487823395,
           "mean": null,
           "std": null
         },
         {
           "date": "2020-08-01",
           "actual": 0.08151671814048722,
-          "backcast": -0.05029337388469862,
+          "backcast": -0.0502935207986835,
           "mean": null,
           "std": null
         },
         {
           "date": "2020-09-01",
           "actual": 0.05653283313074531,
-          "backcast": 0.07373393657121544,
+          "backcast": 0.07372541587601855,
           "mean": null,
           "std": null
         },
         {
           "date": "2020-10-01",
           "actual": 0.02788700284903811,
-          "backcast": 0.05713935143203075,
+          "backcast": 0.05714002902182153,
           "mean": null,
           "std": null
         },
         {
           "date": "2020-11-01",
           "actual": 0.04176844609786001,
-          "backcast": 0.02906115222260921,
+          "backcast": 0.029063136943459997,
           "mean": null,
           "std": null
         },
         {
           "date": "2020-12-01",
           "actual": 0.07158216910322257,
-          "backcast": 0.040611193354553314,
+          "backcast": 0.040610527784100084,
           "mean": null,
           "std": null
         },
         {
           "date": "2021-01-01",
           "actual": 0.1443462079688531,
-          "backcast": 0.06951042500543166,
+          "backcast": 0.06950842217986583,
           "mean": null,
           "std": null
         },
         {
           "date": "2021-02-01",
           "actual": 0.3832187412087036,
-          "backcast": 0.1400785897555942,
+          "backcast": 0.14007366239411295,
           "mean": null,
           "std": null
         },
         {
           "date": "2021-03-01",
           "actual": 0.615087422988077,
-          "backcast": 0.37034874972125575,
+          "backcast": 0.3703327274334097,
           "mean": null,
           "std": null
         },
         {
           "date": "2021-04-01",
           "actual": 0.5382584913990449,
-          "backcast": 0.6030806168831393,
+          "backcast": 0.6030638589334543,
           "mean": null,
           "std": null
         },
         {
           "date": "2021-05-01",
           "actual": 0.4559331551610053,
-          "backcast": 0.5435732734308636,
+          "backcast": 0.5435765751219979,
           "mean": null,
           "std": null
         },
         {
           "date": "2021-06-01",
           "actual": 0.4157118839894367,
-          "backcast": 0.4622044973116001,
+          "backcast": 0.4622104247748742,
           "mean": null,
           "std": null
         },
         {
           "date": "2021-07-01",
           "actual": 0.5069895738770138,
-          "backcast": 0.41946828000216835,
+          "backcast": 0.4194716847968863,
           "mean": null,
           "std": null
         },
         {
           "date": "2021-08-01",
           "actual": 0.5189152362469909,
-          "backcast": 0.503473442852836,
+          "backcast": 0.5034680014492274,
           "mean": null,
           "std": null
         },
         {
           "date": "2021-09-01",
           "actual": 0.770798433778193,
-          "backcast": 0.5195501743854678,
+          "backcast": 0.5195489087444308,
           "mean": null,
           "std": null
         },
         {
           "date": "2021-10-01",
           "actual": 0.8108587061075145,
-          "backcast": 0.7590015430207709,
+          "backcast": 0.7589852042647618,
           "mean": null,
           "std": null
         },
         {
           "date": "2021-11-01",
           "actual": 0.7294080344709886,
-          "backcast": 0.8105784684028657,
+          "backcast": 0.8105742176308655,
           "mean": null,
           "std": null
         },
         {
           "date": "2021-12-01",
           "actual": 0.608291312550995,
-          "backcast": 0.7363741597559195,
+          "backcast": 0.7363792366561848,
           "mean": null,
           "std": null
         },
         {
           "date": "2022-01-01",
           "actual": 0.7483861616169241,
-          "backcast": 0.6174395947610358,
+          "backcast": 0.6174482493746838,
           "mean": null,
           "std": null
         },
         {
           "date": "2022-02-01",
           "actual": 0.516478764325037,
-          "backcast": 0.7433177599777547,
+          "backcast": 0.7433097985505713,
           "mean": null,
           "std": null
         },
         {
           "date": "2022-03-01",
           "actual": 0.8558638631219582,
-          "backcast": 0.5308788396729803,
+          "backcast": 0.5308931622626462,
           "mean": null,
           "std": null
         },
         {
           "date": "2022-04-01",
           "actual": 1.0927888830066652,
-          "backcast": 0.8401390804615957,
+          "backcast": 0.8401188422704177,
           "mean": null,
           "std": null
         },
         {
           "date": "2022-05-01",
           "actual": 0.9676799546619455,
-          "backcast": 1.082105797838183,
+          "backcast": 1.0820882860424867,
           "mean": null,
           "std": null
         },
         {
           "date": "2022-06-01",
           "actual": 0.5284958901198555,
-          "backcast": 0.9774178966260811,
+          "backcast": 0.9774243766636477,
           "mean": null,
           "std": null
         },
         {
           "date": "2022-07-01",
           "actual": 0.41026311564762263,
-          "backcast": 0.5555792513924022,
+          "backcast": 0.5556088190810202,
           "mean": null,
           "std": null
         },
         {
           "date": "2022-08-01",
           "actual": 0.5894524169170801,
-          "backcast": 0.4195758680965046,
+          "backcast": 0.4195870366864161,
           "mean": null,
           "std": null
         },
         {
           "date": "2022-09-01",
           "actual": 0.11578617679189063,
-          "backcast": 0.5814863074895638,
+          "backcast": 0.5814759589958483,
           "mean": null,
           "std": null
         },
         {
           "date": "2022-10-01",
           "actual": -0.18441035991946764,
-          "backcast": 0.14222095347746472,
+          "backcast": 0.14225064701238438,
           "mean": null,
           "std": null
         },
         {
           "date": "2022-11-01",
           "actual": -0.06038064859994152,
-          "backcast": -0.16705296879656792,
+          "backcast": -0.167030023248046,
           "mean": null,
           "std": null
         },
         {
           "date": "2022-12-01",
           "actual": -0.144710798185541,
-          "backcast": -0.067244523543845,
+          "backcast": -0.06725010045456109,
           "mean": null,
           "std": null
         },
         {
           "date": "2023-01-01",
           "actual": -0.23490749462194183,
-          "backcast": -0.14139597303635387,
+          "backcast": -0.1413912207126407,
           "mean": null,
           "std": null
         },
         {
           "date": "2023-02-01",
           "actual": -0.1899256383155138,
-          "backcast": -0.23101561279356111,
+          "backcast": -0.23100922980603267,
           "mean": null,
           "std": null
         },
         {
           "date": "2023-03-01",
           "actual": -0.3340364331239358,
-          "backcast": -0.1935312299860095,
+          "backcast": -0.1935334945859847,
           "mean": null,
           "std": null
         },
         {
           "date": "2023-04-01",
           "actual": -0.46932960703029303,
-          "backcast": -0.32782771063460897,
+          "backcast": -0.32781867734569065,
           "mean": null,
           "std": null
         },
         {
           "date": "2023-05-01",
           "actual": -0.3428930836982039,
-          "backcast": -0.4635641701854692,
+          "backcast": -0.4635544284828063,
           "mean": null,
           "std": null
         },
         {
           "date": "2023-06-01",
           "actual": -0.15520725186704243,
-          "backcast": -0.351591815158358,
+          "backcast": -0.35159905740068037,
           "mean": null,
           "std": null
         },
         {
           "date": "2023-07-01",
           "actual": -0.13231970455200193,
-          "backcast": -0.1675172189710091,
+          "backcast": -0.16753034601036806,
           "mean": null,
           "std": null
         },
         {
           "date": "2023-08-01",
           "actual": -0.21568193463153573,
-          "backcast": -0.13535259778357855,
+          "backcast": -0.13535559339070996,
           "mean": null,
           "std": null
         },
         {
           "date": "2023-09-01",
           "actual": -0.03657536908282322,
-          "backcast": -0.21243334434367636,
+          "backcast": -0.2124282603420221,
           "mean": null,
           "std": null
         },
         {
           "date": "2023-10-01",
           "actual": 0.13796910916183247,
-          "backcast": -0.0472666981932057,
+          "backcast": -0.04727778842176543,
           "mean": null,
           "std": null
         },
         {
           "date": "2023-11-01",
           "actual": -0.02212163096775943,
-          "backcast": 0.12738517638708916,
+          "backcast": 0.1273725552148071,
           "mean": null,
           "std": null
         },
         {
           "date": "2023-12-01",
           "actual": 0.033806974319064764,
-          "backcast": -0.014208538384829493,
+          "backcast": -0.014199510491874295,
           "mean": null,
           "std": null
         },
         {
           "date": "2024-01-01",
           "actual": 0.1156915065143036,
-          "backcast": 0.030666332493591287,
+          "backcast": 0.03066376929511307,
           "mean": null,
           "std": null
         },
         {
           "date": "2024-02-01",
           "actual": 0.33321006895214467,
-          "backcast": 0.11073942024286997,
+          "backcast": 0.11073379264078638,
           "mean": null,
           "std": null
         },
         {
           "date": "2024-03-01",
           "actual": 0.2550436610984703,
-          "backcast": 0.3212090094671853,
+          "backcast": 0.321194282852663,
           "mean": null,
           "std": null
         },
         {
           "date": "2024-04-01",
           "actual": 0.1518401446029074,
-          "backcast": 0.2592120514366454,
+          "backcast": 0.259215548463537,
           "mean": null,
           "std": null
         },
         {
           "date": "2024-05-01",
           "actual": 0.02417635787309691,
-          "backcast": 0.15798601671127227,
+          "backcast": 0.15799322874647567,
           "mean": null,
           "std": null
         },
         {
           "date": "2024-06-01",
           "actual": -0.0647026233643323,
-          "backcast": 0.03137311804187891,
+          "backcast": 0.031382257873868454,
           "mean": null,
           "std": null
         },
         {
           "date": "2024-07-01",
           "actual": -0.13702034715402633,
-          "backcast": -0.059971653593996484,
+          "backcast": -0.059964854895681534,
           "mean": null,
           "std": null
         },
         {
           "date": "2024-08-01",
           "actual": -0.21438734021710915,
-          "backcast": -0.1336278425884943,
+          "backcast": -0.13362241372480094,
           "mean": null,
           "std": null
         },
         {
           "date": "2024-09-01",
           "actual": -0.1902872903408872,
-          "backcast": -0.2110532245191733,
+          "backcast": -0.21104763352832956,
           "mean": null,
           "std": null
         },
         {
           "date": "2024-10-01",
           "actual": -0.11992549793532936,
-          "backcast": -0.19265108969968173,
+          "backcast": -0.19265208232525577,
           "mean": null,
           "std": null
         },
         {
           "date": "2024-11-01",
           "actual": -0.050217536805858054,
-          "backcast": -0.12500007435914953,
+          "backcast": -0.12500481650673817,
           "mean": null,
           "std": null
         },
         {
           "date": "2024-12-01",
           "actual": -0.06262065152134244,
-          "backcast": -0.05516232273691539,
+          "backcast": -0.055167412063943336,
           "mean": null,
           "std": null
         },
         {
           "date": "2025-01-01",
           "actual": -0.19117424386693382,
-          "backcast": -0.06291830063654053,
+          "backcast": -0.0629180693829113,
           "mean": null,
           "std": null
         },
         {
           "date": "2025-02-01",
           "actual": -0.3737009315671521,
-          "backcast": -0.18503001499925534,
+          "backcast": -0.18502163672493366,
           "mean": null,
           "std": null
         },
         {
           "date": "2025-03-01",
           "actual": -0.2774620217747015,
-          "backcast": -0.36474055507190895,
+          "backcast": -0.36472779002499134,
           "mean": null,
           "std": null
         },
         {
           "date": "2025-04-01",
           "actual": -0.23160795842913418,
-          "backcast": -0.28389350464062146,
+          "backcast": -0.28389840844500164,
           "mean": null,
           "std": null
         },
         {
           "date": "2025-05-01",
           "actual": -0.21734569814869464,
-          "backcast": -0.23588211254787167,
+          "backcast": -0.23588575206348075,
           "mean": null,
           "std": null
         },
         {
           "date": "2025-06-01",
           "actual": -0.14610775704472379,
-          "backcast": -0.21964275836152222,
+          "backcast": -0.21964413411334635,
           "mean": null,
           "std": null
         },
         {
           "date": "2025-07-01",
           "actual": -0.05663523412175098,
-          "backcast": -0.1512924844947784,
+          "backcast": -0.15129730218887089,
           "mean": null,
           "std": null
         },
         {
           "date": "2025-08-01",
           "actual": -0.053372688928366,
-          "backcast": -0.06271621660708901,
+          "backcast": -0.06272260184276443,
           "mean": null,
           "std": null
         },
         {
           "date": "2025-09-01",
           "actual": -0.10416736284034755,
-          "backcast": -0.0545771330036718,
+          "backcast": -0.05457806763200561,
           "mean": null,
           "std": null
         },
         {
           "date": "2025-10-01",
           "actual": -0.05364745430634832,
-          "backcast": -0.10218177005799657,
+          "backcast": -0.10217856703945168,
           "mean": null,
           "std": null
         },
         {
           "date": "2025-11-01",
           "actual": -0.11334025668395242,
-          "backcast": -0.0570822983960492,
+          "backcast": -0.0570852310739457,
           "mean": null,
           "std": null
         },
         {
           "date": "2025-12-01",
           "actual": -0.06386347905450585,
-          "backcast": -0.11099972358977177,
+          "backcast": -0.11099620190226851,
           "mean": null,
           "std": null
         },
         {
           "date": "2026-01-01",
           "actual": -0.0469533837383177,
-          "backcast": -0.06724833364588743,
+          "backcast": -0.06725115765368747,
           "mean": null,
           "std": null
         },
         {
           "date": "2026-02-01",
           "actual": 0.03458545936499502,
-          "backcast": -0.0487494912756917,
+          "backcast": -0.048750934372229264,
           "mean": null,
           "std": null
         },
         {
           "date": "2026-03-01",
           "actual": 0.11900959154806401,
-          "backcast": 0.02946895190197347,
+          "backcast": 0.029463494362330228,
           "mean": null,
           "std": null
         },
         {
           "date": "2026-04-01",
           "actual": 0.3668435369610288,
-          "backcast": 0.1138201692368784,
+          "backcast": 0.1138140801170421,
           "mean": null,
           "std": null
         },
         {
           "date": "2026-05-01",
           "actual": 0.29656527406077293,
-          "backcast": 0.35315348409896946,
+          "backcast": 0.3531367442933166,
           "mean": null,
           "std": null
         },
         {
           "date": "2026-06-01",
           "actual": 0.22085650044929195,
-          "backcast": 0.30029043099374725,
+          "backcast": 0.300293188496835,
           "mean": null,
           "std": null
         },
         {
           "date": "2026-07-01",
           "actual": 0.31703636399852697,
-          "backcast": 0.22563401480977932,
+          "backcast": 0.2256393678682137,
           "mean": null,
           "std": null
         },
         {
           "date": "2026-08-01",
           "actual": 0.5339445695490563,
-          "backcast": 0.31238923173966887,
+          "backcast": 0.31238363962475263,
           "mean": null,
           "std": null
         },
         {
           "date": "2026-09-01",
           "actual": 0.25116393807230586,
-          "backcast": 0.5225831704104424,
+          "backcast": 0.5225685031985472,
           "mean": null,
           "std": null
         },
         {
           "date": "2026-10-01",
           "actual": 0.21764307944360617,
-          "backcast": 0.2669812294563929,
+          "backcast": 0.26699805523444803,
           "mean": null,
           "std": null
         },
         {
           "date": "2026-11-01",
-          "actual": 0.28355131232069497,
-          "backcast": 0.2206914048327416,
+          "actual": 0.2923667444720759,
+          "backcast": 0.2206956058173782,
           "mean": null,
           "std": null
         },
@@ -5563,85 +5549,85 @@
           "date": "2026-12-01",
           "actual": null,
           "backcast": null,
-          "mean": 0.28041588096256487,
-          "std": 0.14414540032317508
+          "mean": 0.288752870967758,
+          "std": 0.14415561522015147
         },
         {
           "date": "2027-01-01",
           "actual": null,
           "backcast": null,
-          "mean": 0.2808521439383929,
-          "std": 0.19844527100982898
+          "mean": 0.2892159844005329,
+          "std": 0.198452900694498
         },
         {
           "date": "2027-02-01",
           "actual": null,
           "backcast": null,
-          "mean": 0.28128840691422097,
-          "std": 0.24104361918558176
+          "mean": 0.28967909783330786,
+          "std": 0.24105007485120764
         },
         {
           "date": "2027-03-01",
           "actual": null,
           "backcast": null,
-          "mean": 0.281724669890049,
-          "std": 0.27738492888718946
+          "mean": 0.2901422112660828,
+          "std": 0.2773906916692227
         },
         {
           "date": "2027-04-01",
           "actual": null,
           "backcast": null,
-          "mean": 0.28216093286587707,
-          "std": 0.309679903940878
+          "mean": 0.29060532469885775,
+          "std": 0.3096852039749769
         },
         {
           "date": "2027-05-01",
           "actual": null,
           "backcast": null,
-          "mean": 0.2825971958417051,
-          "std": 0.33908665380841746
+          "mean": 0.2910684381316327,
+          "std": 0.33909162160800205
         },
         {
           "date": "2027-06-01",
           "actual": null,
           "backcast": null,
-          "mean": 0.28303345881753317,
-          "std": 0.36630144209365356
+          "mean": 0.29153155156440763,
+          "std": 0.3663061598253377
         },
         {
           "date": "2027-07-01",
           "actual": null,
           "backcast": null,
-          "mean": 0.2834697217933612,
-          "std": 0.3917813242348318
+          "mean": 0.2919946649971826,
+          "std": 0.39178584744071476
         },
         {
           "date": "2027-08-01",
           "actual": null,
           "backcast": null,
-          "mean": 0.28390598476918927,
-          "std": 0.41584532876609176
+          "mean": 0.2924577784299575,
+          "std": 0.4158496969836528
         },
         {
           "date": "2027-09-01",
           "actual": null,
           "backcast": null,
-          "mean": 0.2843422477450173,
-          "std": 0.43872649890301435
+          "mean": 0.29292089186273246,
+          "std": 0.43873074140724194
         },
         {
           "date": "2027-10-01",
           "actual": null,
           "backcast": null,
-          "mean": 0.28477851072084537,
-          "std": 0.4606011465641574
+          "mean": 0.2933840052955074,
+          "std": 0.460605285714339
         },
         {
           "date": "2027-11-01",
           "actual": null,
           "backcast": null,
-          "mean": 0.2852147736966734,
-          "std": 0.48160644060664626
+          "mean": 0.29384711872828234,
+          "std": 0.48161049391412425
         }
       ]
     },
@@ -5653,840 +5639,840 @@
         {
           "date": "2016-12-01",
           "actual": 0.23572542097095384,
-          "backcast": 0.21284210490839134,
+          "backcast": 0.212842107705177,
           "mean": null,
           "std": null
         },
         {
           "date": "2017-01-01",
           "actual": 0.48722260502620474,
-          "backcast": 0.23374284436138004,
+          "backcast": 0.23374284663179157,
           "mean": null,
           "std": null
         },
         {
           "date": "2017-02-01",
           "actual": 0.3155595454429758,
-          "backcast": 0.4865741442848629,
+          "backcast": 0.4865741464122556,
           "mean": null,
           "std": null
         },
         {
           "date": "2017-03-01",
           "actual": 0.08612369047394974,
-          "backcast": 0.3140157163773713,
+          "backcast": 0.3140157205176417,
           "mean": null,
           "std": null
         },
         {
           "date": "2017-04-01",
           "actual": 0.02150406490787682,
-          "backcast": 0.08339291065010643,
+          "backcast": 0.08339291378597893,
           "mean": null,
           "std": null
         },
         {
           "date": "2017-05-01",
           "actual": -0.1498152720553212,
-          "backcast": 0.018452611120439638,
+          "backcast": 0.018452612661333176,
           "mean": null,
           "std": null
         },
         {
           "date": "2017-06-01",
           "actual": -0.26011566342149484,
-          "backcast": -0.1537340948756128,
+          "backcast": -0.15373409361450266,
           "mean": null,
           "std": null
         },
         {
           "date": "2017-07-01",
           "actual": -0.17424549595565242,
-          "backcast": -0.2645800403338721,
+          "backcast": -0.2645800401868018,
           "mean": null,
           "std": null
         },
         {
           "date": "2017-08-01",
           "actual": -0.22917406472287294,
-          "backcast": -0.1782489796904011,
+          "backcast": -0.17824898040014553,
           "mean": null,
           "std": null
         },
         {
           "date": "2017-09-01",
           "actual": -0.3321078029435246,
-          "backcast": -0.2334360524687729,
+          "backcast": -0.23343605247474736,
           "mean": null,
           "std": null
         },
         {
           "date": "2017-10-01",
           "actual": -0.26154495087759955,
-          "backcast": -0.336868138381988,
+          "backcast": -0.33686813866575827,
           "mean": null,
           "std": null
         },
         {
           "date": "2017-11-01",
           "actual": -0.24193586646296672,
-          "backcast": -0.2659267757107943,
+          "backcast": -0.26592677677166837,
           "mean": null,
           "std": null
         },
         {
           "date": "2017-12-01",
           "actual": -0.24563205562602364,
-          "backcast": -0.24619773442637816,
+          "backcast": -0.24619773495841063,
           "mean": null,
           "std": null
         },
         {
           "date": "2018-01-01",
           "actual": -0.3810516062925857,
-          "backcast": -0.24989110887101618,
+          "backcast": -0.24989110922764438,
           "mean": null,
           "std": null
         },
         {
           "date": "2018-02-01",
           "actual": -0.33484979482500954,
-          "backcast": -0.38595997538769716,
+          "backcast": -0.38595997563600465,
           "mean": null,
           "std": null
         },
         {
           "date": "2018-03-01",
           "actual": -0.29804651965548357,
-          "backcast": -0.3395063891094055,
+          "backcast": -0.3395063903418132,
           "mean": null,
           "std": null
         },
         {
           "date": "2018-04-01",
           "actual": -0.2955363573896096,
-          "backcast": -0.30249987643039994,
+          "backcast": -0.3024998773174305,
           "mean": null,
           "std": null
         },
         {
           "date": "2018-05-01",
           "actual": -0.15638465861995132,
-          "backcast": -0.2999557447923616,
+          "backcast": -0.2999557453804558,
           "mean": null,
           "std": null
         },
         {
           "date": "2018-06-01",
           "actual": -0.1448291474083524,
-          "backcast": -0.16010709163272763,
+          "backcast": -0.16010709226130815,
           "mean": null,
           "std": null
         },
         {
           "date": "2018-07-01",
           "actual": -0.2893221875881645,
-          "backcast": -0.14847777094496467,
+          "backcast": -0.1484777705432245,
           "mean": null,
           "std": null
         },
         {
           "date": "2018-08-01",
           "actual": -0.260296909208943,
-          "backcast": -0.293647954724453,
+          "backcast": -0.2936479541315649,
           "mean": null,
           "std": null
         },
         {
           "date": "2018-09-01",
           "actual": -0.22433840374574976,
-          "backcast": -0.2644631024081204,
+          "backcast": -0.26446310285369906,
           "mean": null,
           "std": null
         },
         {
           "date": "2018-10-01",
           "actual": -0.1047125763211334,
-          "backcast": -0.2283135243575661,
+          "backcast": -0.2283135245811558,
           "mean": null,
           "std": null
         },
         {
           "date": "2018-11-01",
           "actual": -0.13782960172803804,
-          "backcast": -0.10810190338112116,
+          "backcast": -0.10810190337452472,
           "mean": null,
           "std": null
         },
         {
           "date": "2018-12-01",
           "actual": -0.22435627595760332,
-          "backcast": -0.14135915344352443,
+          "backcast": -0.14135915253068337,
           "mean": null,
           "std": null
         },
         {
           "date": "2019-01-01",
           "actual": -0.03558940424090651,
-          "backcast": -0.2282754903679032,
+          "backcast": -0.22827548963868133,
           "mean": null,
           "std": null
         },
         {
           "date": "2019-02-01",
           "actual": -0.025432773179394408,
-          "backcast": -0.03860820740923285,
+          "backcast": -0.03860820735873544,
           "mean": null,
           "std": null
         },
         {
           "date": "2019-03-01",
           "actual": 0.05419399313670459,
-          "backcast": -0.02839029159426591,
+          "backcast": -0.028390290157090683,
           "mean": null,
           "std": null
         },
         {
           "date": "2019-04-01",
           "actual": 0.06540231849838496,
-          "backcast": 0.051618814019978566,
+          "backcast": 0.05161881551847166,
           "mean": null,
           "std": null
         },
         {
           "date": "2019-05-01",
           "actual": -0.048335301047813695,
-          "backcast": 0.06289065985005081,
+          "backcast": 0.06289066193403647,
           "mean": null,
           "std": null
         },
         {
           "date": "2019-06-01",
           "actual": 0.013033863594974049,
-          "backcast": -0.05135717637167791,
+          "backcast": -0.05135717416825631,
           "mean": null,
           "std": null
         },
         {
           "date": "2019-07-01",
           "actual": 0.1319871673962083,
-          "backcast": 0.010306013103878266,
+          "backcast": 0.010306014478876137,
           "mean": null,
           "std": null
         },
         {
           "date": "2019-08-01",
           "actual": 0.007759671674216095,
-          "backcast": 0.1298124207553729,
+          "backcast": 0.12981242256488779,
           "mean": null,
           "std": null
         },
         {
           "date": "2019-09-01",
           "actual": 0.08932806299699814,
-          "backcast": 0.005032645254400378,
+          "backcast": 0.005032647955163276,
           "mean": null,
           "std": null
         },
         {
           "date": "2019-10-01",
           "actual": -0.08950718940386171,
-          "backcast": 0.08698074849098983,
+          "backcast": 0.08698075028650605,
           "mean": null,
           "std": null
         },
         {
           "date": "2019-11-01",
           "actual": -0.026859031996002036,
-          "backcast": -0.09264593824201116,
+          "backcast": -0.0926459358274014,
           "mean": null,
           "std": null
         },
         {
           "date": "2019-12-01",
           "actual": 0.10081279718097758,
-          "backcast": -0.029704088289180988,
+          "backcast": -0.029704087164944142,
           "mean": null,
           "std": null
         },
         {
           "date": "2020-01-01",
           "actual": 0.14658738505454405,
-          "backcast": 0.09854782434782555,
+          "backcast": 0.09854782593726684,
           "mean": null,
           "std": null
         },
         {
           "date": "2020-02-01",
           "actual": 0.12358376374366498,
-          "backcast": 0.1445349813945285,
+          "backcast": 0.14453498391950612,
           "mean": null,
           "std": null
         },
         {
           "date": "2020-03-01",
           "actual": -0.1879537665982588,
-          "backcast": 0.12143906350673232,
+          "backcast": 0.12143906636709578,
           "mean": null,
           "std": null
         },
         {
           "date": "2020-04-01",
           "actual": -0.17276178955668942,
-          "backcast": -0.19145547110243263,
+          "backcast": -0.19145546842398647,
           "mean": null,
           "std": null
         },
         {
           "date": "2020-05-01",
           "actual": -0.11247918417412961,
-          "backcast": -0.1761818659322334,
+          "backcast": -0.1761818654990271,
           "mean": null,
           "std": null
         },
         {
           "date": "2020-06-01",
           "actual": -0.040361396501887636,
-          "backcast": -0.11562228836488858,
+          "backcast": -0.11562228779068714,
           "mean": null,
           "std": null
         },
         {
           "date": "2020-07-01",
           "actual": -0.001771986088595856,
-          "backcast": -0.04317869057273479,
+          "backcast": -0.0431786895291047,
           "mean": null,
           "std": null
         },
         {
           "date": "2020-08-01",
           "actual": 0.12680380770546829,
-          "backcast": -0.004410799386541381,
+          "backcast": -0.004410797795891645,
           "mean": null,
           "std": null
         },
         {
           "date": "2020-09-01",
           "actual": 0.07331664434428298,
-          "backcast": 0.12472815564518086,
+          "backcast": 0.12472815755699453,
           "mean": null,
           "std": null
         },
         {
           "date": "2020-10-01",
           "actual": 0.10584822633406188,
-          "backcast": 0.07102128392124685,
+          "backcast": 0.0710212867599983,
           "mean": null,
           "std": null
         },
         {
           "date": "2020-11-01",
           "actual": 0.065729713256518,
-          "backcast": 0.10370106696390473,
+          "backcast": 0.10370106942900624,
           "mean": null,
           "std": null
         },
         {
           "date": "2020-12-01",
           "actual": 0.09326595395705684,
-          "backcast": 0.06342165656631898,
+          "backcast": 0.06342165926059953,
           "mean": null,
           "std": null
         },
         {
           "date": "2021-01-01",
           "actual": 0.037866272392311995,
-          "backcast": 0.09108382379727469,
+          "backcast": 0.09108382621622836,
           "mean": null,
           "std": null
         },
         {
           "date": "2021-02-01",
           "actual": 0.17603779047154933,
-          "backcast": 0.03546053629207993,
+          "backcast": 0.0354605388962375,
           "mean": null,
           "std": null
         },
         {
           "date": "2021-03-01",
           "actual": 0.4472497919308047,
-          "backcast": 0.17422025151053944,
+          "backcast": 0.17422025377736727,
           "mean": null,
           "std": null
         },
         {
           "date": "2021-04-01",
           "actual": 0.7146552556652586,
-          "backcast": 0.4465698950232267,
+          "backcast": 0.4465698984181096,
           "mean": null,
           "std": null
         },
         {
           "date": "2021-05-01",
           "actual": 0.6246677216801064,
-          "backcast": 0.7150877669319965,
+          "backcast": 0.715087772413887,
           "mean": null,
           "std": null
         },
         {
           "date": "2021-06-01",
           "actual": 0.5297783871503325,
-          "backcast": 0.6247265948907363,
+          "backcast": 0.6247266022411031,
           "mean": null,
           "std": null
         },
         {
           "date": "2021-07-01",
           "actual": 0.48089878520596696,
-          "backcast": 0.5294465196691869,
+          "backcast": 0.5294465262843776,
           "mean": null,
           "std": null
         },
         {
           "date": "2021-08-01",
           "actual": 0.6326119672784098,
-          "backcast": 0.4803679470895626,
+          "backcast": 0.4803679529635867,
           "mean": null,
           "std": null
         },
         {
           "date": "2021-09-01",
           "actual": 0.607273756736834,
-          "backcast": 0.6327025421982495,
+          "backcast": 0.6327025477898888,
           "mean": null,
           "std": null
         },
         {
           "date": "2021-10-01",
           "actual": 0.45823032119363427,
-          "backcast": 0.6072609633348961,
+          "backcast": 0.6072609699877816,
           "mean": null,
           "std": null
         },
         {
           "date": "2021-11-01",
           "actual": 0.40161078995311783,
-          "backcast": 0.45761415496584734,
+          "backcast": 0.4576141613079228,
           "mean": null,
           "std": null
         },
         {
           "date": "2021-12-01",
           "actual": 0.360000727258474,
-          "backcast": 0.40076879782257685,
+          "backcast": 0.4007688030226039,
           "mean": null,
           "std": null
         },
         {
           "date": "2022-01-01",
           "actual": 0.2720575654617996,
-          "backcast": 0.35899500444805105,
+          "backcast": 0.35899500919243277,
           "mean": null,
           "std": null
         },
         {
           "date": "2022-02-01",
           "actual": 0.11567101776758526,
-          "backcast": 0.2707040866361981,
+          "backcast": 0.2707040910001433,
           "mean": null,
           "std": null
         },
         {
           "date": "2022-03-01",
           "actual": 0.45972389804101166,
-          "backcast": 0.11369986588225214,
+          "backcast": 0.11369986947632203,
           "mean": null,
           "std": null
         },
         {
           "date": "2022-04-01",
           "actual": 0.33270778998088324,
-          "backcast": 0.4591258776542321,
+          "backcast": 0.45912588040182345,
           "mean": null,
           "std": null
         },
         {
           "date": "2022-05-01",
           "actual": 0.2992810606347023,
-          "backcast": 0.3316100903630595,
+          "backcast": 0.33161009549131415,
           "mean": null,
           "std": null
         },
         {
           "date": "2022-06-01",
           "actual": 0.31981766392550837,
-          "backcast": 0.29805607729301536,
+          "backcast": 0.2980560814583414,
           "mean": null,
           "std": null
         },
         {
           "date": "2022-07-01",
           "actual": 0.20301371710226257,
-          "backcast": 0.31867802108744,
+          "backcast": 0.31867802502300024,
           "mean": null,
           "std": null
         },
         {
           "date": "2022-08-01",
           "actual": 0.13783688474735278,
-          "backcast": 0.20142225319325027,
+          "backcast": 0.20142225715942555,
           "mean": null,
           "std": null
         },
         {
           "date": "2022-09-01",
           "actual": 0.1985538760421044,
-          "backcast": 0.1359980009122162,
+          "backcast": 0.13599800396368827,
           "mean": null,
           "std": null
         },
         {
           "date": "2022-10-01",
           "actual": 0.2132115422399934,
-          "backcast": 0.19695746007652687,
+          "backcast": 0.19695746272080178,
           "mean": null,
           "std": null
         },
         {
           "date": "2022-11-01",
           "actual": 0.28666984767022696,
-          "backcast": 0.21167788541022686,
+          "backcast": 0.2116778885136795,
           "mean": null,
           "std": null
         },
         {
           "date": "2022-12-01",
           "actual": 0.22613227464340557,
-          "backcast": 0.2854246268152098,
+          "backcast": 0.28542463010606667,
           "mean": null,
           "std": null
         },
         {
           "date": "2023-01-01",
           "actual": 0.35196365604844027,
-          "backcast": 0.2246598771258275,
+          "backcast": 0.22465988087952593,
           "mean": null,
           "std": null
         },
         {
           "date": "2023-02-01",
           "actual": 0.4466887779022519,
-          "backcast": 0.350977158646661,
+          "backcast": 0.3509771621045975,
           "mean": null,
           "std": null
         },
         {
           "date": "2023-03-01",
           "actual": 0.24620958326016829,
-          "backcast": 0.44606621156678644,
+          "backcast": 0.4460662160455533,
           "mean": null,
           "std": null
         },
         {
           "date": "2023-04-01",
           "actual": 0.4267248751257333,
-          "backcast": 0.2448299718609139,
+          "backcast": 0.2448299767706512,
           "mean": null,
           "std": null
         },
         {
           "date": "2023-05-01",
           "actual": 0.4131400679266781,
-          "backcast": 0.426031669181579,
+          "backcast": 0.4260316728559352,
           "mean": null,
           "std": null
         },
         {
           "date": "2023-06-01",
           "actual": 0.28851147817784417,
-          "backcast": 0.41239839921034294,
+          "backcast": 0.4123984041692409,
           "mean": null,
           "std": null
         },
         {
           "date": "2023-07-01",
           "actual": 0.4396306978802724,
-          "backcast": 0.28730580459786964,
+          "backcast": 0.2873058092817816,
           "mean": null,
           "std": null
         },
         {
           "date": "2023-08-01",
           "actual": 0.4751462658258463,
-          "backcast": 0.43899340961765604,
+          "backcast": 0.43899341359408517,
           "mean": null,
           "std": null
         },
         {
           "date": "2023-09-01",
           "actual": 0.474611016822321,
-          "backcast": 0.47464337970388937,
+          "backcast": 0.4746433848167089,
           "mean": null,
           "std": null
         },
         {
           "date": "2023-10-01",
           "actual": 0.5207608538461612,
-          "backcast": 0.47410801139129494,
+          "backcast": 0.47410801674649666,
           "mean": null,
           "std": null
         },
         {
           "date": "2023-11-01",
           "actual": 0.4058401194769683,
-          "backcast": 0.5204300024637203,
+          "backcast": 0.520430007866416,
           "mean": null,
           "std": null
         },
         {
           "date": "2023-12-01",
           "actual": 0.09272753414514567,
-          "backcast": 0.4050879742390867,
+          "backcast": 0.4050879797897329,
           "mean": null,
           "std": null
         },
         {
           "date": "2024-01-01",
           "actual": 0.25246017374884056,
-          "backcast": 0.0908311871522908,
+          "backcast": 0.09083119138210778,
           "mean": null,
           "std": null
         },
         {
           "date": "2024-02-01",
           "actual": 0.1302155907856204,
-          "backcast": 0.25115372049056806,
+          "backcast": 0.251153722696108,
           "mean": null,
           "std": null
         },
         {
           "date": "2024-03-01",
           "actual": 0.1507248431139545,
-          "backcast": 0.12846935618342273,
+          "backcast": 0.12846935935893547,
           "mean": null,
           "std": null
         },
         {
           "date": "2024-04-01",
           "actual": -0.1468626108379918,
-          "backcast": 0.1490592441034261,
+          "backcast": 0.14905924642883586,
           "mean": null,
           "std": null
         },
         {
           "date": "2024-05-01",
           "actual": -0.1801067668558488,
-          "backcast": -0.14959654120411667,
+          "backcast": -0.14959653921161278,
           "mean": null,
           "std": null
         },
         {
           "date": "2024-06-01",
           "actual": -0.015226631550553704,
-          "backcast": -0.18295045303721005,
+          "backcast": -0.1829504532424857,
           "mean": null,
           "std": null
         },
         {
           "date": "2024-07-01",
           "actual": -0.1479533131039602,
-          "backcast": -0.017469145113461072,
+          "backcast": -0.017469145252639335,
           "mean": null,
           "std": null
         },
         {
           "date": "2024-08-01",
           "actual": -0.2330556247999679,
-          "backcast": -0.1506618486916339,
+          "backcast": -0.15066184784428585,
           "mean": null,
           "std": null
         },
         {
           "date": "2024-09-01",
           "actual": -0.17491152775614283,
-          "backcast": -0.2360573848417408,
+          "backcast": -0.23605738508667143,
           "mean": null,
           "std": null
         },
         {
           "date": "2024-10-01",
           "actual": -0.13753421065425486,
-          "backcast": -0.17769645519097624,
+          "backcast": -0.17769645592062036,
           "mean": null,
           "std": null
         },
         {
           "date": "2024-11-01",
           "actual": -0.16771099398678735,
-          "backcast": -0.1401772180605605,
+          "backcast": -0.14017721827183846,
           "mean": null,
           "std": null
         },
         {
           "date": "2024-12-01",
           "actual": 0.038855654275009144,
-          "backcast": -0.17045095277693945,
+          "backcast": -0.17045095274845828,
           "mean": null,
           "std": null
         },
         {
           "date": "2025-01-01",
           "actual": -0.16148331437422225,
-          "backcast": 0.036850120134940156,
+          "backcast": 0.0368501203616353,
           "mean": null,
           "std": null
         },
         {
           "date": "2025-02-01",
           "actual": -0.13965454033778535,
-          "backcast": -0.16418233399824808,
+          "backcast": -0.16418233264183607,
           "mean": null,
           "std": null
         },
         {
           "date": "2025-03-01",
           "actual": -0.17260354728678773,
-          "backcast": -0.14226809843356847,
+          "backcast": -0.1422680984678853,
           "mean": null,
           "std": null
         },
         {
           "date": "2025-04-01",
           "actual": -0.19357945330858517,
-          "backcast": -0.17532243876262188,
+          "backcast": -0.17532243867999187,
           "mean": null,
           "std": null
         },
         {
           "date": "2025-05-01",
           "actual": -0.14650861323152242,
-          "backcast": -0.19636151972430713,
+          "backcast": -0.1963615198983476,
           "mean": null,
           "std": null
         },
         {
           "date": "2025-06-01",
           "actual": -0.31451298751207346,
-          "backcast": -0.14911876948014968,
+          "backcast": -0.14911876968290855,
           "mean": null,
           "std": null
         },
         {
           "date": "2025-07-01",
           "actual": -0.15622127348922665,
-          "backcast": -0.3176915209095327,
+          "backcast": -0.3176915210971631,
           "mean": null,
           "std": null
         },
         {
           "date": "2025-08-01",
           "actual": -0.14423801969508732,
-          "backcast": -0.15884681647960708,
+          "backcast": -0.15884681751956187,
           "mean": null,
           "std": null
         },
         {
           "date": "2025-09-01",
           "actual": -0.26090196526024934,
-          "backcast": -0.1468136996785484,
+          "backcast": -0.1468136995157606,
           "mean": null,
           "std": null
         },
         {
           "date": "2025-10-01",
           "actual": -0.3625525364744343,
-          "backcast": -0.2638657093564687,
+          "backcast": -0.263865709338361,
           "mean": null,
           "std": null
         },
         {
           "date": "2025-11-01",
           "actual": -0.25407351770718256,
-          "backcast": -0.365850821769913,
+          "backcast": -0.3658508227961628,
           "mean": null,
           "std": null
         },
         {
           "date": "2025-12-01",
           "actual": -0.22355368427529887,
-          "backcast": -0.2569941695910811,
+          "backcast": -0.25699417107561734,
           "mean": null,
           "std": null
         },
         {
           "date": "2026-01-01",
           "actual": -0.26700694299965766,
-          "backcast": -0.22636173753967614,
+          "backcast": -0.22636173813440158,
           "mean": null,
           "std": null
         },
         {
           "date": "2026-02-01",
           "actual": -0.23847414298077418,
-          "backcast": -0.2699513923199135,
+          "backcast": -0.269951392765036,
           "mean": null,
           "std": null
         },
         {
           "date": "2026-03-01",
           "actual": -0.12086156094435585,
-          "backcast": -0.24131331530735395,
+          "backcast": -0.24131331597094158,
           "mean": null,
           "std": null
         },
         {
           "date": "2026-04-01",
           "actual": -0.05999401402146487,
-          "backcast": -0.12329921719072423,
+          "backcast": -0.12329921733741221,
           "mean": null,
           "std": null
         },
         {
           "date": "2026-05-01",
           "actual": -0.08651907766102873,
-          "backcast": -0.062221346982089615,
+          "backcast": -0.06222134610425411,
           "mean": null,
           "std": null
         },
         {
           "date": "2026-06-01",
           "actual": 0.037929445219473834,
-          "backcast": -0.08882686769208119,
+          "backcast": -0.08882686641878121,
           "mean": null,
           "std": null
         },
         {
           "date": "2026-07-01",
           "actual": -0.03752795054891722,
-          "backcast": 0.03604000286238262,
+          "backcast": 0.03604000427009192,
           "mean": null,
           "std": null
         },
         {
           "date": "2026-08-01",
           "actual": 0.1867787022612406,
-          "backcast": -0.03965939685228891,
+          "backcast": -0.039659394717266185,
           "mean": null,
           "std": null
         },
         {
           "date": "2026-09-01",
           "actual": 0.1599465812272638,
-          "backcast": 0.18538969351487075,
+          "backcast": 0.18538969568697572,
           "mean": null,
           "std": null
         },
         {
           "date": "2026-10-01",
           "actual": 0.37568319980319664,
-          "backcast": 0.15847442642916393,
+          "backcast": 0.1584744301663503,
           "mean": null,
           "std": null
         },
         {
           "date": "2026-11-01",
-          "actual": 0.131851179852724,
-          "backcast": 0.374918583117958,
+          "actual": 0.261677291114889,
+          "backcast": 0.37491858722565763,
           "mean": null,
           "std": null
         },
@@ -6494,85 +6480,85 @@
           "date": "2026-12-01",
           "actual": null,
           "backcast": null,
-          "mean": 0.13029736632796715,
-          "std": 0.1522544873362306
+          "mean": 0.2605450071468777,
+          "std": 0.15176319273226604
         },
         {
           "date": "2027-01-01",
           "actual": null,
           "backcast": null,
-          "mean": 0.12874354906488347,
-          "std": 0.21566850337051494
+          "mean": 0.25941272061818094,
+          "std": 0.21497258478192866
         },
         {
           "date": "2027-02-01",
           "actual": null,
           "backcast": null,
-          "mean": 0.1271897318017998,
-          "std": 0.26456459334913235
+          "mean": 0.25828043408948415,
+          "std": 0.26371089797191777
         },
         {
           "date": "2027-03-01",
           "actual": null,
           "backcast": null,
-          "mean": 0.12563591453871611,
-          "std": 0.305983645122603
+          "mean": 0.25714814756078735,
+          "std": 0.30499630034018554
         },
         {
           "date": "2027-04-01",
           "actual": null,
           "backcast": null,
-          "mean": 0.12408209727563244,
-          "std": 0.3426479307925302
+          "mean": 0.25601586103209056,
+          "std": 0.3415422796563764
         },
         {
           "date": "2027-05-01",
           "actual": null,
           "backcast": null,
-          "mean": 0.12252828001254876,
-          "std": 0.3759511461352512
+          "mean": 0.2548835745033938,
+          "std": 0.37473803446286447
         },
         {
           "date": "2027-06-01",
           "actual": null,
           "backcast": null,
-          "mean": 0.12097446274946508,
-          "std": 0.4067197690539387
+          "mean": 0.253751287974697,
+          "std": 0.4054073757478581
         },
         {
           "date": "2027-07-01",
           "actual": null,
           "backcast": null,
-          "mean": 0.1194206454863814,
-          "std": 0.4354913584651227
+          "mean": 0.2526190014460002,
+          "std": 0.43408612780738687
         },
         {
           "date": "2027-08-01",
           "actual": null,
           "backcast": null,
-          "mean": 0.11786682822329772,
-          "std": 0.46263865229862733
+          "mean": 0.2514867149173034,
+          "std": 0.4611458258014959
         },
         {
           "date": "2027-09-01",
           "actual": null,
           "backcast": null,
-          "mean": 0.11631301096021404,
-          "std": 0.4884325628914605
+          "mean": 0.2503544283886066,
+          "std": 0.48685650787236806
         },
         {
           "date": "2027-10-01",
           "actual": null,
           "backcast": null,
-          "mean": 0.11475919369713036,
-          "std": 0.5130772466389869
+          "mean": 0.24922214185990982,
+          "std": 0.5114216716314693
         },
         {
           "date": "2027-11-01",
           "actual": null,
           "backcast": null,
-          "mean": 0.11320537643404668,
-          "std": 0.536731031544865
+          "mean": 0.24808985533121303,
+          "std": 0.5349991341796788
         }
       ]
     },
@@ -6584,840 +6570,840 @@
         {
           "date": "2016-12-01",
           "actual": -0.16206183364491278,
-          "backcast": -0.2474568807732203,
+          "backcast": -0.24720852450629743,
           "mean": null,
           "std": null
         },
         {
           "date": "2017-01-01",
           "actual": -0.16104236836340546,
-          "backcast": -0.16684128655608513,
+          "backcast": -0.16654515302290537,
           "mean": null,
           "std": null
         },
         {
           "date": "2017-02-01",
           "actual": -0.05318961591239191,
-          "backcast": -0.16355837079129484,
+          "backcast": -0.16353237777449656,
           "mean": null,
           "std": null
         },
         {
           "date": "2017-03-01",
           "actual": -0.10399030435189893,
-          "backcast": -0.05806585772089775,
+          "backcast": -0.057690110126483486,
           "mean": null,
           "std": null
         },
         {
           "date": "2017-04-01",
           "actual": -0.09895884357325324,
-          "backcast": -0.10471875998585374,
+          "backcast": -0.10486710610815164,
           "mean": null,
           "std": null
         },
         {
           "date": "2017-05-01",
           "actual": -0.07590478066760742,
-          "backcast": -0.10110785965677176,
+          "backcast": -0.10109301354124543,
           "mean": null,
           "std": null
         },
         {
           "date": "2017-06-01",
           "actual": 0.29135176541294117,
-          "backcast": -0.07847042889226562,
+          "backcast": -0.07838525442313467,
           "mean": null,
           "std": null
         },
         {
           "date": "2017-07-01",
           "actual": 0.2277516370280277,
-          "backcast": 0.28099804422655017,
+          "backcast": 0.2822596755764883,
           "mean": null,
           "std": null
         },
         {
           "date": "2017-08-01",
           "actual": 0.22029868392350482,
-          "backcast": 0.229000002528614,
+          "backcast": 0.22884864459874227,
           "mean": null,
           "std": null
         },
         {
           "date": "2017-09-01",
           "actual": 0.23920499879309398,
-          "backcast": 0.2202532252315122,
+          "backcast": 0.22021868124553606,
           "mean": null,
           "std": null
         },
         {
           "date": "2017-10-01",
           "actual": 0.08647050873443352,
-          "backcast": 0.2384784801369726,
+          "backcast": 0.23854110172417634,
           "mean": null,
           "std": null
         },
         {
           "date": "2017-11-01",
           "actual": 0.07108293682848776,
-          "backcast": 0.08978397997476319,
+          "backcast": 0.08926625935798851,
           "mean": null,
           "std": null
         },
         {
           "date": "2017-12-01",
           "actual": 0.016035810332413636,
-          "backcast": 0.07056257061668657,
+          "backcast": 0.07048488974819914,
           "mean": null,
           "std": null
         },
         {
           "date": "2018-01-01",
           "actual": 0.027216474900407572,
-          "backcast": 0.01625185455271426,
+          "backcast": 0.016062973782282577,
           "mean": null,
           "std": null
         },
         {
           "date": "2018-02-01",
           "actual": 0.08685725204381489,
-          "backcast": 0.025648308890765414,
+          "backcast": 0.02567992520183361,
           "mean": null,
           "std": null
         },
         {
           "date": "2018-03-01",
           "actual": 0.007332595632226102,
-          "backcast": 0.08417788377427163,
+          "backcast": 0.08438624181813553,
           "mean": null,
           "std": null
         },
         {
           "date": "2018-04-01",
           "actual": 0.2011821888903682,
-          "backcast": 0.00815450779926861,
+          "backcast": 0.007896656420148715,
           "mean": null,
           "std": null
         },
         {
           "date": "2018-05-01",
           "actual": 0.20244908416818164,
-          "backcast": 0.1953628595777825,
+          "backcast": 0.19601338738914814,
           "mean": null,
           "std": null
         },
         {
           "date": "2018-06-01",
           "actual": -0.03965671139069571,
-          "backcast": 0.20188287998783325,
+          "backcast": 0.2019220910643114,
           "mean": null,
           "std": null
         },
         {
           "date": "2018-07-01",
           "actual": 0.17212910726454145,
-          "backcast": -0.034400753867881016,
+          "backcast": -0.035224199335947136,
           "mean": null,
           "std": null
         },
         {
           "date": "2018-08-01",
           "actual": 0.27003065595478004,
-          "backcast": 0.16579197458811346,
+          "backcast": 0.16647452305980712,
           "mean": null,
           "std": null
         },
         {
           "date": "2018-09-01",
           "actual": 0.14451295977404532,
-          "backcast": 0.2670590736107772,
+          "backcast": 0.26743026573131146,
           "mean": null,
           "std": null
         },
         {
           "date": "2018-10-01",
           "actual": 0.19653056891838672,
-          "backcast": 0.14732922818610392,
+          "backcast": 0.1469196404077106,
           "mean": null,
           "std": null
         },
         {
           "date": "2018-11-01",
           "actual": 0.27608606668831137,
-          "backcast": 0.19475664180005953,
+          "backcast": 0.1949131543609702,
           "mean": null,
           "std": null
         },
         {
           "date": "2018-12-01",
           "actual": 0.15199812068495633,
-          "backcast": 0.2737902710336017,
+          "backcast": 0.2740703382422664,
           "mean": null,
           "std": null
         },
         {
           "date": "2019-01-01",
           "actual": 0.14594976260230186,
-          "backcast": 0.15483813852267928,
+          "backcast": 0.1544288748608254,
           "mean": null,
           "std": null
         },
         {
           "date": "2019-02-01",
           "actual": -0.036175205878541394,
-          "backcast": 0.14557903770044223,
+          "backcast": 0.1455375590277143,
           "mean": null,
           "std": null
         },
         {
           "date": "2019-03-01",
           "actual": 0.05460119137784569,
-          "backcast": -0.03253009654226967,
+          "backcast": -0.03315170560174914,
           "mean": null,
           "std": null
         },
         {
           "date": "2019-04-01",
           "actual": -0.16411111244511745,
-          "backcast": 0.05109686314014784,
+          "backcast": 0.05137745729033908,
           "mean": null,
           "std": null
         },
         {
           "date": "2019-05-01",
           "actual": -0.03850950503212203,
-          "backcast": -0.16010915912925872,
+          "backcast": -0.1608367968399683,
           "mean": null,
           "std": null
         },
         {
           "date": "2019-06-01",
           "actual": 0.0349962588987065,
-          "backcast": -0.043411496139014065,
+          "backcast": -0.04301601314564762,
           "mean": null,
           "std": null
         },
         {
           "date": "2019-07-01",
           "actual": -0.13937013162321044,
-          "backcast": 0.03166140712971155,
+          "backcast": 0.031937502755064844,
           "mean": null,
           "std": null
         },
         {
           "date": "2019-08-01",
           "actual": -0.1654620211161596,
-          "backcast": -0.13647100453455083,
+          "backcast": -0.1370481521396063,
           "mean": null,
           "std": null
         },
         {
           "date": "2019-09-01",
           "actual": -0.07254019591492855,
-          "backcast": -0.16668094145777027,
+          "backcast": -0.16679504323817848,
           "mean": null,
           "std": null
         },
         {
           "date": "2019-10-01",
           "actual": -0.021846364033732413,
-          "backcast": -0.0767967477534098,
+          "backcast": -0.07647963203582024,
           "mean": null,
           "std": null
         },
         {
           "date": "2019-11-01",
           "actual": 0.025065010756402994,
-          "backcast": -0.02475861199540129,
+          "backcast": -0.024564399008425802,
           "mean": null,
           "std": null
         },
         {
           "date": "2019-12-01",
           "actual": 0.09562093387038817,
-          "backcast": 0.022516836955782743,
+          "backcast": 0.02269052459113565,
           "mean": null,
           "std": null
         },
         {
           "date": "2020-01-01",
           "actual": 0.07109688175789608,
-          "backcast": 0.09274054437358767,
+          "backcast": 0.0929930796693502,
           "mean": null,
           "std": null
         },
         {
           "date": "2020-02-01",
           "actual": 0.1563854996821208,
-          "backcast": 0.07078233032883241,
+          "backcast": 0.07071384451423976,
           "mean": null,
           "std": null
         },
         {
           "date": "2020-03-01",
           "actual": 0.21326914354063264,
-          "backcast": 0.15343240494426535,
+          "backcast": 0.15372154428207643,
           "mean": null,
           "std": null
         },
         {
           "date": "2020-04-01",
           "actual": 0.2083971780241649,
-          "backcast": 0.2112992537283779,
+          "backcast": 0.21150942522574392,
           "mean": null,
           "std": null
         },
         {
           "date": "2020-05-01",
           "actual": 0.01906170294476106,
-          "backcast": 0.2081766177343923,
+          "backcast": 0.20817096670343802,
           "mean": null,
           "std": null
         },
         {
           "date": "2020-06-01",
           "actual": -0.07332199154163432,
-          "backcast": 0.023257267653227477,
+          "backcast": 0.022611512157689168,
           "mean": null,
           "std": null
         },
         {
           "date": "2020-07-01",
           "actual": 0.05134542313870494,
-          "backcast": -0.07213868705338058,
+          "backcast": -0.07248485947351727,
           "mean": null,
           "std": null
         },
         {
           "date": "2020-08-01",
           "actual": 0.19586190803978365,
-          "backcast": 0.04687481990177302,
+          "backcast": 0.047286237137624795,
           "mean": null,
           "std": null
         },
         {
           "date": "2020-09-01",
           "actual": 0.14128382043611354,
-          "backcast": 0.19130740110307837,
+          "backcast": 0.1918245309132301,
           "mean": null,
           "std": null
         },
         {
           "date": "2020-10-01",
           "actual": 0.13061670549522586,
-          "backcast": 0.14210719707491445,
+          "backcast": 0.1419485544834428,
           "mean": null,
           "std": null
         },
         {
           "date": "2020-11-01",
           "actual": 0.00726778179684251,
-          "backcast": 0.13030950173702585,
+          "backcast": 0.13026546055703023,
           "mean": null,
           "std": null
         },
         {
           "date": "2020-12-01",
           "actual": 0.08574672636310754,
-          "backcast": 0.009578177797582497,
+          "backcast": 0.009156730614141755,
           "mean": null,
           "std": null
         },
         {
           "date": "2021-01-01",
           "actual": 0.14686019876528178,
-          "backcast": 0.08277965466698596,
+          "backcast": 0.08302792835333048,
           "mean": null,
           "std": null
         },
         {
           "date": "2021-02-01",
           "actual": 0.20113899455987272,
-          "backcast": 0.14449881104121984,
+          "backcast": 0.1447224839823681,
           "mean": null,
           "std": null
         },
         {
           "date": "2021-03-01",
           "actual": 0.10942455669971429,
-          "backcast": 0.1992208491106818,
+          "backcast": 0.19941854680365112,
           "mean": null,
           "std": null
         },
         {
           "date": "2021-04-01",
           "actual": 0.4317637929651865,
-          "backcast": 0.1112497696910812,
+          "backcast": 0.11094765154917856,
           "mean": null,
           "std": null
         },
         {
           "date": "2021-05-01",
           "actual": 0.30092185319734055,
-          "backcast": 0.42337824408485225,
+          "backcast": 0.4244624021966206,
           "mean": null,
           "std": null
         },
         {
           "date": "2021-06-01",
           "actual": 0.4079196626180035,
-          "backcast": 0.3044790206447147,
+          "backcast": 0.3040875388582045,
           "mean": null,
           "std": null
         },
         {
           "date": "2021-07-01",
           "actual": 0.3845107917582984,
-          "backcast": 0.4055520509778732,
+          "backcast": 0.40589402493618476,
           "mean": null,
           "std": null
         },
         {
           "date": "2021-08-01",
           "actual": 0.35282737983564316,
-          "backcast": 0.3855547219487738,
+          "backcast": 0.3854905464956924,
           "mean": null,
           "std": null
         },
         {
           "date": "2021-09-01",
           "actual": 0.329695799867876,
-          "backcast": 0.3540675963635225,
+          "backcast": 0.35395351938508535,
           "mean": null,
           "std": null
         },
         {
           "date": "2021-10-01",
           "actual": 0.40305174383957976,
-          "backcast": 0.3306034137825195,
+          "backcast": 0.3305165886417604,
           "mean": null,
           "std": null
         },
         {
           "date": "2021-11-01",
           "actual": 0.4580331934702402,
-          "backcast": 0.4015292681663703,
+          "backcast": 0.40177316421242387,
           "mean": null,
           "std": null
         },
         {
           "date": "2021-12-01",
           "actual": 0.342712341102281,
-          "backcast": 0.4571837083072695,
+          "backcast": 0.45738145142138087,
           "mean": null,
           "std": null
         },
         {
           "date": "2022-01-01",
           "actual": 0.26897509585795376,
-          "backcast": 0.34621192698893993,
+          "backcast": 0.3458257051130337,
           "mean": null,
           "std": null
         },
         {
           "date": "2022-02-01",
           "actual": 0.5394027413565436,
-          "backcast": 0.2711234804790762,
+          "backcast": 0.27084971646066314,
           "mean": null,
           "std": null
         },
         {
           "date": "2022-03-01",
           "actual": 0.8007312382285121,
-          "backcast": 0.5328999263227517,
+          "backcast": 0.5338067541887866,
           "mean": null,
           "std": null
         },
         {
           "date": "2022-04-01",
           "actual": 0.6884977364098355,
-          "backcast": 0.7952906607885039,
+          "backcast": 0.7962252166827082,
           "mean": null,
           "std": null
         },
         {
           "date": "2022-05-01",
           "actual": 0.9056338604600436,
-          "backcast": 0.6931652800703005,
+          "backcast": 0.6928234851985633,
           "mean": null,
           "std": null
         },
         {
           "date": "2022-06-01",
           "actual": 0.5986916640547459,
-          "backcast": 0.9021577092698305,
+          "backcast": 0.9028725722716062,
           "mean": null,
           "std": null
         },
         {
           "date": "2022-07-01",
           "actual": 0.40992206949804944,
-          "backcast": 0.6085359389202442,
+          "backcast": 0.6075182748464978,
           "mean": null,
           "std": null
         },
         {
           "date": "2022-08-01",
           "actual": 0.4444218779412368,
-          "backcast": 0.4160543792113989,
+          "backcast": 0.4153512024788595,
           "mean": null,
           "std": null
         },
         {
           "date": "2022-09-01",
           "actual": 0.6388853322188277,
-          "backcast": 0.44428577254183343,
+          "backcast": 0.44436415042380006,
           "mean": null,
           "std": null
         },
         {
           "date": "2022-10-01",
           "actual": 0.48532965246008763,
-          "backcast": 0.6348232416962407,
+          "backcast": 0.6354876532682214,
           "mean": null,
           "std": null
         },
         {
           "date": "2022-11-01",
           "actual": 0.21561223936005525,
-          "backcast": 0.49036590049077416,
+          "backcast": 0.48987188667135284,
           "mean": null,
           "std": null
         },
         {
           "date": "2022-12-01",
           "actual": 0.18700679761931482,
-          "backcast": 0.22312489700793908,
+          "backcast": 0.22217518693367838,
           "mean": null,
           "std": null
         },
         {
           "date": "2023-01-01",
           "actual": 0.13202098464079826,
-          "backcast": 0.18767761019670962,
+          "backcast": 0.18753008916431319,
           "mean": null,
           "std": null
         },
         {
           "date": "2023-02-01",
           "actual": -0.12119451598568665,
-          "backcast": 0.13303113684913756,
+          "backcast": 0.1328369132970213,
           "mean": null,
           "std": null
         },
         {
           "date": "2023-03-01",
           "actual": -0.2488305982113057,
-          "backcast": -0.1155587564978741,
+          "backcast": -0.11643101149540705,
           "mean": null,
           "std": null
         },
         {
           "date": "2023-04-01",
           "actual": -0.3926509209596526,
-          "backcast": -0.24709178476629226,
+          "backcast": -0.24756851979245348,
           "mean": null,
           "std": null
         },
         {
           "date": "2023-05-01",
           "actual": -0.40221391812078966,
-          "backcast": -0.3911088776852047,
+          "backcast": -0.39161767335124326,
           "mean": null,
           "std": null
         },
         {
           "date": "2023-06-01",
           "actual": -0.2237067560203264,
-          "backcast": -0.40449128557356223,
+          "backcast": -0.4045425323583447,
           "mean": null,
           "std": null
         },
         {
           "date": "2023-07-01",
           "actual": -0.13678754604817078,
-          "backcast": -0.2307082797534744,
+          "backcast": -0.23009406232970375,
           "mean": null,
           "std": null
         },
         {
           "date": "2023-08-01",
           "actual": -0.2541174396307577,
-          "backcast": -0.14100231646957237,
+          "backcast": -0.14066771161533387,
           "mean": null,
           "std": null
         },
         {
           "date": "2023-09-01",
           "actual": -0.3924106638687406,
-          "backcast": -0.252929031149655,
+          "backcast": -0.2533071106254774,
           "mean": null,
           "std": null
         },
         {
           "date": "2023-10-01",
           "actual": -0.36396892505544376,
-          "backcast": -0.39099095010932233,
+          "backcast": -0.39147656825194604,
           "mean": null,
           "std": null
         },
         {
           "date": "2023-11-01",
           "actual": -0.21667031949747628,
-          "backcast": -0.36713000521914035,
+          "backcast": -0.36705069603678875,
           "mean": null,
           "std": null
         },
         {
           "date": "2023-12-01",
           "actual": -0.15627927576497525,
-          "backcast": -0.22275469122465882,
+          "backcast": -0.22224059717742947,
           "mean": null,
           "std": null
         },
         {
           "date": "2024-01-01",
           "actual": -0.11684361706532354,
-          "backcast": -0.15976323468862677,
+          "backcast": -0.15952465547398617,
           "mean": null,
           "std": null
         },
         {
           "date": "2024-02-01",
           "actual": -0.07701162860657573,
-          "backcast": -0.11951107352308021,
+          "backcast": -0.11935962730473905,
           "mean": null,
           "std": null
         },
         {
           "date": "2024-03-01",
           "actual": -0.07986402613041643,
-          "backcast": -0.07951485437851068,
+          "backcast": -0.07936700239838826,
           "mean": null,
           "std": null
         },
         {
           "date": "2024-04-01",
           "actual": 0.10274369397411243,
-          "backcast": -0.08116426504550187,
+          "backcast": -0.08116256591472167,
           "mean": null,
           "std": null
         },
         {
           "date": "2024-05-01",
           "actual": 0.2819407394485096,
-          "backcast": 0.09691969345002188,
+          "backcast": 0.09754586794802496,
           "mean": null,
           "std": null
         },
         {
           "date": "2024-06-01",
           "actual": -0.034478399278712435,
-          "backcast": 0.276741758603466,
+          "backcast": 0.2773871997633789,
           "mean": null,
           "std": null
         },
         {
           "date": "2024-07-01",
           "actual": -0.1410140905871019,
-          "backcast": -0.026830194232197454,
+          "backcast": -0.02787588036628381,
           "mean": null,
           "std": null
         },
         {
           "date": "2024-08-01",
           "actual": -0.07793824985186193,
-          "backcast": -0.1393058651793288,
+          "backcast": -0.13972179958053885,
           "mean": null,
           "std": null
         },
         {
           "date": "2024-09-01",
           "actual": 0.031153842116919517,
-          "backcast": -0.0809488006132271,
+          "backcast": -0.0807506828398272,
           "mean": null,
           "std": null
         },
         {
           "date": "2024-10-01",
           "actual": 0.05377054154981753,
-          "backcast": 0.027109226189366026,
+          "backcast": 0.02749551512553383,
           "mean": null,
           "std": null
         },
         {
           "date": "2024-11-01",
           "actual": -0.04038964817297708,
-          "backcast": 0.05222030425696936,
+          "backcast": 0.05231999892490381,
           "mean": null,
           "std": null
         },
         {
           "date": "2024-12-01",
           "actual": -0.025167136192385198,
-          "backcast": -0.038908946933537476,
+          "backcast": -0.03922293240871275,
           "mean": null,
           "std": null
         },
         {
           "date": "2025-01-01",
           "actual": -0.01714664445732461,
-          "backcast": -0.026628212735193,
+          "backcast": -0.02658991294045364,
           "mean": null,
           "std": null
         },
         {
           "date": "2025-02-01",
           "actual": -0.07410480586637269,
-          "backcast": -0.018455294980055093,
+          "backcast": -0.01842277970810421,
           "mean": null,
           "std": null
         },
         {
           "date": "2025-03-01",
           "actual": -0.053037529414364015,
-          "backcast": -0.07377384311828214,
+          "backcast": -0.07396348908008124,
           "mean": null,
           "std": null
         },
         {
           "date": "2025-04-01",
           "actual": -0.20170120978545736,
-          "backcast": -0.05478271609236225,
+          "backcast": -0.05471747884566301,
           "mean": null,
           "std": null
         },
         {
           "date": "2025-05-01",
           "actual": -0.27902989773701836,
-          "backcast": -0.1992347915147401,
+          "backcast": -0.19973473645233464,
           "mean": null,
           "std": null
         },
         {
           "date": "2025-06-01",
           "actual": -0.14084612238420569,
-          "backcast": -0.2787214563666852,
+          "backcast": -0.27900659040693304,
           "mean": null,
           "std": null
         },
         {
           "date": "2025-07-01",
           "actual": -0.029973854662926347,
-          "backcast": -0.146189451099268,
+          "backcast": -0.14572725028618827,
           "mean": null,
           "std": null
         },
         {
           "date": "2025-08-01",
           "actual": -0.01493624115014347,
-          "backcast": -0.03431612591798134,
+          "backcast": -0.03390923572598032,
           "mean": null,
           "std": null
         },
         {
           "date": "2025-09-01",
           "actual": -0.09472912550772006,
-          "backcast": -0.016491232065828285,
+          "backcast": -0.016415816461936825,
           "mean": null,
           "std": null
         },
         {
           "date": "2025-10-01",
           "actual": -0.05972666260095427,
-          "backcast": -0.09380220639005912,
+          "backcast": -0.09406777124276784,
           "mean": null,
           "std": null
         },
         {
           "date": "2025-11-01",
           "actual": 0.03137420837941329,
-          "backcast": -0.06184320048981559,
+          "backcast": -0.061734356078898885,
           "mean": null,
           "std": null
         },
         {
           "date": "2025-12-01",
           "actual": -0.08409703446983341,
-          "backcast": 0.027905376158587108,
+          "backcast": 0.028225108786754844,
           "mean": null,
           "std": null
         },
         {
           "date": "2026-01-01",
           "actual": -0.04426159770232296,
-          "backcast": -0.08216827967284326,
+          "backcast": -0.08254287966900266,
           "mean": null,
           "std": null
         },
         {
           "date": "2026-02-01",
           "actual": 0.1439387018384597,
-          "backcast": -0.04642180509618001,
+          "backcast": -0.04630259891638681,
           "mean": null,
           "std": null
         },
         {
           "date": "2026-03-01",
           "actual": 0.2259983584296874,
-          "backcast": 0.13811980348951639,
+          "backcast": 0.1387709419160127,
           "mean": null,
           "std": null
         },
         {
           "date": "2026-04-01",
           "actual": 0.3687070606101899,
-          "backcast": 0.22334907384345135,
+          "backcast": 0.22366404697129683,
           "mean": null,
           "std": null
         },
         {
           "date": "2026-05-01",
           "actual": 0.2664350547408405,
-          "backcast": 0.3649175263688593,
+          "backcast": 0.3654200943687269,
           "mean": null,
           "std": null
         },
         {
           "date": "2026-06-01",
           "actual": 0.23063272126101708,
-          "backcast": 0.2691795322504934,
+          "backcast": 0.26885553424698994,
           "mean": null,
           "std": null
         },
         {
           "date": "2026-07-01",
           "actual": 0.31139470962544125,
-          "backcast": 0.231566877934247,
+          "backcast": 0.23142670276991653,
           "mean": null,
           "std": null
         },
         {
           "date": "2026-08-01",
           "actual": 0.5930657908768109,
-          "backcast": 0.3092594863749176,
+          "backcast": 0.30952739348379804,
           "mean": null,
           "std": null
         },
         {
           "date": "2026-09-01",
           "actual": 0.4090744041111922,
-          "backcast": 0.5861122296006465,
+          "backcast": 0.587085577897601,
           "mean": null,
           "std": null
         },
         {
           "date": "2026-10-01",
           "actual": 0.15881851258778568,
-          "backcast": 0.4145076119371237,
+          "backcast": 0.41392749747287005,
           "mean": null,
           "std": null
         },
         {
           "date": "2026-11-01",
-          "actual": 0.1402724867050853,
-          "backcast": 0.16564284034255142,
+          "actual": 0.08707061908486713,
+          "backcast": 0.1647561113461639,
           "mean": null,
           "std": null
         },
@@ -7425,85 +7411,85 @@
           "date": "2026-12-01",
           "actual": null,
           "backcast": null,
-          "mean": 0.14054019998835957,
-          "std": 0.13773539484426148
+          "mean": 0.08837348284732187,
+          "std": 0.13779802101376612
         },
         {
           "date": "2027-01-01",
           "actual": null,
           "backcast": null,
-          "mean": 0.1400946080050679,
-          "std": 0.19237412335846907
+          "mean": 0.08775611900829557,
+          "std": 0.19278981708617163
         },
         {
           "date": "2027-02-01",
           "actual": null,
           "backcast": null,
-          "mean": 0.13964901602177623,
-          "std": 0.23486608121942265
+          "mean": 0.08713875516926926,
+          "std": 0.23551214347990465
         },
         {
           "date": "2027-03-01",
           "actual": null,
           "backcast": null,
-          "mean": 0.13920342403848457,
-          "std": 0.27098682135996
+          "mean": 0.08652139133024296,
+          "std": 0.27181328718350795
         },
         {
           "date": "2027-04-01",
           "actual": null,
           "backcast": null,
-          "mean": 0.1387578320551929,
-          "std": 0.3030233441795238
+          "mean": 0.08590402749121666,
+          "std": 0.30400229224824804
         },
         {
           "date": "2027-05-01",
           "actual": null,
           "backcast": null,
-          "mean": 0.13831224007190124,
-          "std": 0.33215951809010935
+          "mean": 0.08528666365219036,
+          "std": 0.3332728035192927
         },
         {
           "date": "2027-06-01",
           "actual": null,
           "backcast": null,
-          "mean": 0.13786664808860957,
-          "std": 0.3591020083774146
+          "mean": 0.08466929981316405,
+          "std": 0.36033674075899974
         },
         {
           "date": "2027-07-01",
           "actual": null,
           "backcast": null,
-          "mean": 0.1374210561053179,
-          "std": 0.3843124614891415
+          "mean": 0.08405193597413775,
+          "std": 0.38565892865182383
         },
         {
           "date": "2027-08-01",
           "actual": null,
           "backcast": null,
-          "mean": 0.13697546412202624,
-          "std": 0.40811198513751995
+          "mean": 0.08343457213511145,
+          "std": 0.4095625582506605
         },
         {
           "date": "2027-09-01",
           "actual": null,
           "backcast": null,
-          "mean": 0.13652987213873458,
-          "std": 0.43073451863231194
+          "mean": 0.08281720829608515,
+          "std": 0.43228301653862466
         },
         {
           "date": "2027-10-01",
           "actual": null,
           "backcast": null,
-          "mean": 0.1360842801554429,
-          "std": 0.45235668171365917
+          "mean": 0.08219984445705884,
+          "std": 0.4539979747539066
         },
         {
           "date": "2027-11-01",
           "actual": null,
           "backcast": null,
-          "mean": 0.13563868817215124,
-          "std": 0.47311565003836054
+          "mean": 0.08158248061803254,
+          "std": 0.47484539929394737
         }
       ]
     },
@@ -9377,840 +9363,840 @@
         {
           "date": "2016-10-01",
           "actual": 0.0014406102813295796,
-          "backcast": 0.0033543132122760603,
+          "backcast": 0.003352724248999918,
           "mean": null,
           "std": null
         },
         {
           "date": "2016-11-01",
           "actual": 0.005204617150970092,
-          "backcast": 0.0023734081907947195,
+          "backcast": 0.002372287226905944,
           "mean": null,
           "std": null
         },
         {
           "date": "2016-12-01",
           "actual": 0.007664057884333442,
-          "backcast": 0.004065984988899182,
+          "backcast": 0.004066020946900514,
           "mean": null,
           "std": null
         },
         {
           "date": "2017-01-01",
           "actual": 0.00499805918559737,
-          "backcast": 0.006227457973448159,
+          "backcast": 0.006228172682496821,
           "mean": null,
           "std": null
         },
         {
           "date": "2017-02-01",
           "actual": 0.0028378050261017584,
-          "backcast": 0.005691733755451863,
+          "backcast": 0.005691796223080432,
           "mean": null,
           "std": null
         },
         {
           "date": "2017-03-01",
           "actual": 0.00046408847668311104,
-          "backcast": 0.004221161625422998,
+          "backcast": 0.004220604487674718,
           "mean": null,
           "std": null
         },
         {
           "date": "2017-04-01",
           "actual": 0.005737463823111799,
-          "backcast": 0.002207331246912053,
+          "backcast": 0.002206312428952328,
           "mean": null,
           "std": null
         },
         {
           "date": "2017-05-01",
           "actual": 0.007872764301264379,
-          "backcast": 0.004277399344817585,
+          "backcast": 0.004277622636740004,
           "mean": null,
           "std": null
         },
         {
           "date": "2017-06-01",
           "actual": 0.0030285813776609327,
-          "backcast": 0.006422015849175661,
+          "backcast": 0.006422817317357391,
           "mean": null,
           "std": null
         },
         {
           "date": "2017-07-01",
           "actual": -0.0046183587760816325,
-          "backcast": 0.0046539013188432385,
+          "backcast": 0.004653573188900385,
           "mean": null,
           "std": null
         },
         {
           "date": "2017-08-01",
           "actual": 0.006737810339595862,
-          "backcast": -0.00046980538188327365,
+          "backcast": -0.0004718195458933399,
           "mean": null,
           "std": null
         },
         {
           "date": "2017-09-01",
           "actual": 0.009678739436170147,
-          "backcast": 0.0036161017886679383,
+          "backcast": 0.003616606529963447,
           "mean": null,
           "std": null
         },
         {
           "date": "2017-10-01",
           "actual": 0.003976476551086794,
-          "backcast": 0.007127366440187638,
+          "backcast": 0.007128789036325794,
           "mean": null,
           "std": null
         },
         {
           "date": "2017-11-01",
           "actual": 0.010142755226311362,
-          "backcast": 0.00550266710245007,
+          "backcast": 0.00550267053802537,
           "mean": null,
           "std": null
         },
         {
           "date": "2017-12-01",
           "actual": 0.008358562233196531,
-          "backcast": 0.008238187157204903,
+          "backcast": 0.008239100377794972,
           "mean": null,
           "std": null
         },
         {
           "date": "2018-01-01",
           "actual": 0.007787182231835166,
-          "backcast": 0.008471742364020566,
+          "backcast": 0.008472168589561721,
           "mean": null,
           "std": null
         },
         {
           "date": "2018-02-01",
           "actual": 0.008042915727191513,
-          "backcast": 0.008253307382108359,
+          "backcast": 0.008253352172859144,
           "mean": null,
           "std": null
         },
         {
           "date": "2018-03-01",
           "actual": 0.0174880195825855,
-          "backcast": 0.008295434965385838,
+          "backcast": 0.0082954012106695,
           "mean": null,
           "std": null
         },
         {
           "date": "2018-04-01",
           "actual": 0.0025057498655054466,
-          "backcast": 0.013623314567602582,
+          "backcast": 0.01362512309221601,
           "mean": null,
           "std": null
         },
         {
           "date": "2018-05-01",
           "actual": 0.014045613404576107,
-          "backcast": 0.00761629054831688,
+          "backcast": 0.007614883283334609,
           "mean": null,
           "std": null
         },
         {
           "date": "2018-06-01",
           "actual": 0.02813192334924519,
-          "backcast": 0.01137108498398531,
+          "backcast": 0.011371717956395367,
           "mean": null,
           "std": null
         },
         {
           "date": "2018-07-01",
           "actual": 0.012995153940738247,
-          "backcast": 0.020982268610108695,
+          "backcast": 0.020985895280274273,
           "mean": null,
           "std": null
         },
         {
           "date": "2018-08-01",
           "actual": 0.005719494215140175,
-          "backcast": 0.0168427198270321,
+          "backcast": 0.016842769139817297,
           "mean": null,
           "std": null
         },
         {
           "date": "2018-09-01",
           "actual": 0.006187368695037776,
-          "backcast": 0.010877678247267592,
+          "backcast": 0.010875472832285843,
           "mean": null,
           "std": null
         },
         {
           "date": "2018-10-01",
           "actual": 0.010479036359249516,
-          "backcast": 0.008430021279473718,
+          "backcast": 0.008428072152912214,
           "mean": null,
           "std": null
         },
         {
           "date": "2018-11-01",
           "actual": 0.01724254778796741,
-          "backcast": 0.009722949275520299,
+          "backcast": 0.009722461156323891,
           "mean": null,
           "std": null
         },
         {
           "date": "2018-12-01",
           "actual": 0.015367193921317357,
-          "backcast": 0.014097757179506818,
+          "backcast": 0.014099027299919902,
           "mean": null,
           "std": null
         },
         {
           "date": "2019-01-01",
           "actual": -0.0067670654879660175,
-          "backcast": 0.015029841708601534,
+          "backcast": 0.015030664740046894,
           "mean": null,
           "std": null
         },
         {
           "date": "2019-02-01",
           "actual": -0.0070817915018501765,
-          "backcast": 0.0030549389753468234,
+          "backcast": 0.0030509470517601726,
           "mean": null,
           "std": null
         },
         {
           "date": "2019-03-01",
           "actual": -0.01334034718569177,
-          "backcast": -0.002557779522231846,
+          "backcast": -0.002561638174958347,
           "mean": null,
           "std": null
         },
         {
           "date": "2019-04-01",
           "actual": -0.0040949804975203286,
-          "backcast": -0.008607580539144028,
+          "backcast": -0.008611514042693792,
           "mean": null,
           "std": null
         },
         {
           "date": "2019-05-01",
           "actual": -0.004686940577839027,
-          "backcast": -0.006180671655706891,
+          "backcast": -0.006181585782530343,
           "mean": null,
           "std": null
         },
         {
           "date": "2019-06-01",
           "actual": 0.0028768380106942715,
-          "backcast": -0.005409170670197263,
+          "backcast": -0.005409314964136501,
           "mean": null,
           "std": null
         },
         {
           "date": "2019-07-01",
           "actual": -0.009229288313446715,
-          "backcast": -0.000829805944257421,
+          "backcast": -0.0008282402419945782,
           "mean": null,
           "std": null
         },
         {
           "date": "2019-08-01",
           "actual": -0.0009171363680677835,
-          "backcast": -0.00551672258147102,
+          "backcast": -0.005517714068526999,
           "mean": null,
           "std": null
         },
         {
           "date": "2019-09-01",
           "actual": 0.004781983673258106,
-          "backcast": -0.0029998165261721967,
+          "backcast": -0.002999372396390484,
           "mean": null,
           "std": null
         },
         {
           "date": "2019-10-01",
           "actual": 0.0,
-          "backcast": 0.0013262018304506563,
+          "backcast": 0.0013279381835598948,
           "mean": null,
           "std": null
         },
         {
           "date": "2019-11-01",
           "actual": 0.0008485660286057239,
-          "backcast": 0.0006196173182901556,
+          "backcast": 0.0006201225869498513,
           "mean": null,
           "std": null
         },
         {
           "date": "2019-12-01",
           "actual": -0.0020484668312745757,
-          "backcast": 0.0007722116143748704,
+          "backcast": 0.0007724687112962528,
           "mean": null,
           "std": null
         },
         {
           "date": "2020-01-01",
           "actual": 0.011226664706746936,
-          "backcast": -0.0007755507402161323,
+          "backcast": -0.0007760165997049527,
           "mean": null,
           "std": null
         },
         {
           "date": "2020-02-01",
           "actual": 0.007903360534601278,
-          "backcast": 0.005928027783495287,
+          "backcast": 0.005930200523372068,
           "mean": null,
           "std": null
         },
         {
           "date": "2020-03-01",
           "actual": 0.0007393032067275485,
-          "backcast": 0.007116876306280938,
+          "backcast": 0.007118247724097809,
           "mean": null,
           "std": null
         },
         {
           "date": "2020-04-01",
           "actual": -0.006411832778822513,
-          "backcast": 0.003660613677926511,
+          "backcast": 0.003659949729003011,
           "mean": null,
           "std": null
         },
         {
           "date": "2020-05-01",
           "actual": -0.023421518292838006,
-          "backcast": -0.0018959425887770406,
+          "backcast": -0.0018982755603447075,
           "mean": null,
           "std": null
         },
         {
           "date": "2020-06-01",
           "actual": -0.019355753341514514,
-          "backcast": -0.013899066814899034,
+          "backcast": -0.013904460016116046,
           "mean": null,
           "std": null
         },
         {
           "date": "2020-07-01",
           "actual": -0.015464935647290567,
-          "backcast": -0.017081766371661495,
+          "backcast": -0.017085345693269482,
           "mean": null,
           "std": null
         },
         {
           "date": "2020-08-01",
           "actual": -0.012598709770686112,
-          "backcast": -0.016357340795811307,
+          "backcast": -0.016358683114773797,
           "mean": null,
           "std": null
         },
         {
           "date": "2020-09-01",
           "actual": -0.009430180254732523,
-          "backcast": -0.01443021072876442,
+          "backcast": -0.014430106496735366,
           "mean": null,
           "std": null
         },
         {
           "date": "2020-10-01",
           "actual": -0.006671123878656093,
-          "backcast": -0.011789282733614494,
+          "backcast": -0.01178826943677735,
           "mean": null,
           "std": null
         },
         {
           "date": "2020-11-01",
           "actual": -0.01731779181512738,
-          "backcast": -0.009052931648943486,
+          "backcast": -0.009051477393659593,
           "mean": null,
           "std": null
         },
         {
           "date": "2020-12-01",
           "actual": -0.029991321750526878,
-          "backcast": -0.013735524661619553,
+          "backcast": -0.013736548776829505,
           "mean": null,
           "std": null
         },
         {
           "date": "2021-01-01",
           "actual": -0.012399382211320087,
-          "backcast": -0.02291293076398578,
+          "backcast": -0.022916689125623915,
           "mean": null,
           "std": null
         },
         {
           "date": "2021-02-01",
           "actual": -0.0036338135917378667,
-          "backcast": -0.017290070159130935,
+          "backcast": -0.017289715292403814,
           "mean": null,
           "std": null
         },
         {
           "date": "2021-03-01",
           "actual": 0.004773507035950475,
-          "backcast": -0.009859268097892282,
+          "backcast": -0.009856405891806731,
           "mean": null,
           "std": null
         },
         {
           "date": "2021-04-01",
           "actual": 0.01431498797075137,
-          "backcast": -0.0018085191966400876,
+          "backcast": -0.0018043102640589383,
           "mean": null,
           "std": null
         },
         {
           "date": "2021-05-01",
           "actual": 0.019138969606095957,
-          "backcast": 0.007152658822468743,
+          "backcast": 0.007157791684198061,
           "mean": null,
           "std": null
         },
         {
           "date": "2021-06-01",
           "actual": 0.000264284939824444,
-          "backcast": 0.01390272368168294,
+          "backcast": 0.013907460857964824,
           "mean": null,
           "std": null
         },
         {
           "date": "2021-07-01",
           "actual": 0.006183918017676149,
-          "backcast": 0.006475031234901756,
+          "backcast": 0.006474458395813705,
           "mean": null,
           "std": null
         },
         {
           "date": "2021-08-01",
           "actual": 0.005351214637878021,
-          "backcast": 0.006391215562312777,
+          "backcast": 0.006390897577355292,
           "mean": null,
           "std": null
         },
         {
           "date": "2021-09-01",
           "actual": 0.00223889740800276,
-          "backcast": 0.005889729702169836,
+          "backcast": 0.005889376840815365,
           "mean": null,
           "std": null
         },
         {
           "date": "2021-10-01",
           "actual": 0.002659004001449583,
-          "backcast": 0.003932299572544916,
+          "backcast": 0.003931405866368625,
           "mean": null,
           "std": null
         },
         {
           "date": "2021-11-01",
           "actual": 0.008068138873241537,
-          "backcast": 0.0032762975759700374,
+          "backcast": 0.00327563204738996,
           "mean": null,
           "std": null
         },
         {
           "date": "2021-12-01",
           "actual": -0.003810508019047032,
-          "backcast": 0.005981985403651616,
+          "backcast": 0.005982639820915827,
           "mean": null,
           "std": null
         },
         {
           "date": "2022-01-01",
           "actual": 0.011256131261430102,
-          "backcast": 0.0006141843474023409,
+          "backcast": 0.0006125147051598839,
           "mean": null,
           "std": null
         },
         {
           "date": "2022-02-01",
           "actual": 0.012062794277606148,
-          "backcast": 0.006541115337631531,
+          "backcast": 0.00654248384700301,
           "mean": null,
           "std": null
         },
         {
           "date": "2022-03-01",
           "actual": 0.02054097236459773,
-          "backcast": 0.009679670885436156,
+          "backcast": 0.009681401307876732,
           "mean": null,
           "std": null
         },
         {
           "date": "2022-04-01",
           "actual": 0.013481412372613688,
-          "backcast": 0.01580941222124924,
+          "backcast": 0.015812384936475098,
           "mean": null,
           "std": null
         },
         {
           "date": "2022-05-01",
           "actual": 0.011357537922348282,
-          "backcast": 0.014674103233196208,
+          "backcast": 0.014675002009249335,
           "mean": null,
           "std": null
         },
         {
           "date": "2022-06-01",
           "actual": 0.02019326093387619,
-          "backcast": 0.012978841939589899,
+          "backcast": 0.012978598031529504,
           "mean": null,
           "std": null
         },
         {
           "date": "2022-07-01",
           "actual": 0.013167502377802398,
-          "backcast": 0.017109521080025267,
+          "backcast": 0.017110870363959117,
           "mean": null,
           "std": null
         },
         {
           "date": "2022-08-01",
           "actual": 0.01702036254282402,
-          "backcast": 0.015086883987641936,
+          "backcast": 0.015086722688713161,
           "mean": null,
           "std": null
         },
         {
           "date": "2022-09-01",
           "actual": 0.02289835958685882,
-          "backcast": 0.016303884800056026,
+          "backcast": 0.01630421389122915,
           "mean": null,
           "std": null
         },
         {
           "date": "2022-10-01",
           "actual": 0.015026501082542554,
-          "backcast": 0.02011469318327767,
+          "backcast": 0.020116183507486368,
           "mean": null,
           "std": null
         },
         {
           "date": "2022-11-01",
           "actual": 0.018822347735977907,
-          "backcast": 0.017479179032942365,
+          "backcast": 0.017478855756091875,
           "mean": null,
           "std": null
         },
         {
           "date": "2022-12-01",
           "actual": 0.04088458951373597,
-          "backcast": 0.01838525026860276,
+          "backcast": 0.018385390460295872,
           "mean": null,
           "std": null
         },
         {
           "date": "2023-01-01",
           "actual": 0.007866910218250256,
-          "backcast": 0.03102435999398107,
+          "backcast": 0.03102896454101277,
           "mean": null,
           "std": null
         },
         {
           "date": "2023-02-01",
           "actual": 0.008348890657424057,
-          "backcast": 0.01846266245693248,
+          "backcast": 0.018460140583640452,
           "mean": null,
           "std": null
         },
         {
           "date": "2023-03-01",
           "actual": 0.013290198781471974,
-          "backcast": 0.013023677407720112,
+          "backcast": 0.013020515965438071,
           "mean": null,
           "std": null
         },
         {
           "date": "2023-04-01",
           "actual": 0.007640641983876151,
-          "backcast": 0.013290563326971976,
+          "backcast": 0.013289186954828407,
           "mean": null,
           "std": null
         },
         {
           "date": "2023-05-01",
           "actual": 0.02877708229552467,
-          "backcast": 0.010280830229454706,
+          "backcast": 0.010279074808032503,
           "mean": null,
           "std": null
         },
         {
           "date": "2023-06-01",
           "actual": 0.022241750652443937,
-          "backcast": 0.020621762259889383,
+          "backcast": 0.02062468410560259,
           "mean": null,
           "std": null
         },
         {
           "date": "2023-07-01",
           "actual": 0.010730583892688772,
-          "backcast": 0.021696771570328063,
+          "backcast": 0.021698444359122444,
           "mean": null,
           "std": null
         },
         {
           "date": "2023-08-01",
           "actual": 0.008476942573009794,
-          "backcast": 0.015808399649794653,
+          "backcast": 0.01580697545598599,
           "mean": null,
           "std": null
         },
         {
           "date": "2023-09-01",
           "actual": 0.005747646796782524,
-          "backcast": 0.011885174770687432,
+          "backcast": 0.011883062440819962,
           "mean": null,
           "std": null
         },
         {
           "date": "2023-10-01",
           "actual": 0.014669597921473931,
-          "backcast": 0.0085914415002824,
+          "backcast": 0.008589248041716279,
           "mean": null,
           "std": null
         },
         {
           "date": "2023-11-01",
           "actual": 0.006366486039899977,
-          "backcast": 0.012034455130090417,
+          "backcast": 0.012034675229035558,
           "mean": null,
           "std": null
         },
         {
           "date": "2023-12-01",
           "actual": 0.00774586382493192,
-          "backcast": 0.009000946828142594,
+          "backcast": 0.008999906587974432,
           "mean": null,
           "std": null
         },
         {
           "date": "2024-01-01",
           "actual": 0.03819354186523416,
-          "backcast": 0.008386159028243264,
+          "backcast": 0.008385427643726474,
           "mean": null,
           "std": null
         },
         {
           "date": "2024-02-01",
           "actual": 0.03667437477640956,
-          "backcast": 0.024957670321930695,
+          "backcast": 0.024963329376619894,
           "mean": null,
           "std": null
         },
         {
           "date": "2024-03-01",
           "actual": 0.03252138125286286,
-          "backcast": 0.03164150453170961,
+          "backcast": 0.03164646107110355,
           "mean": null,
           "std": null
         },
         {
           "date": "2024-04-01",
           "actual": 0.03905198615576522,
-          "backcast": 0.03237715144586948,
+          "backcast": 0.03237962219915775,
           "mean": null,
           "std": null
         },
         {
           "date": "2024-05-01",
           "actual": 0.04268100127018437,
-          "backcast": 0.036322618867256844,
+          "backcast": 0.03632512850666195,
           "mean": null,
           "std": null
         },
         {
           "date": "2024-06-01",
           "actual": 0.08028392567522213,
-          "backcast": 0.04012007935185159,
+          "backcast": 0.040122551198789554,
           "mean": null,
           "std": null
         },
         {
           "date": "2024-07-01",
           "actual": 0.060587323680547644,
-          "backcast": 0.06264324332682839,
+          "backcast": 0.06265251293075176,
           "mean": null,
           "std": null
         },
         {
           "date": "2024-08-01",
           "actual": 0.05125765847632713,
-          "backcast": 0.0619745305077641,
+          "backcast": 0.06197843628392208,
           "mean": null,
           "std": null
         },
         {
           "date": "2024-09-01",
           "actual": 0.050457328051854544,
-          "backcast": 0.05650762504037539,
+          "backcast": 0.056507347779415816,
           "mean": null,
           "std": null
         },
         {
           "date": "2024-10-01",
           "actual": 0.04726535640614249,
-          "backcast": 0.053579165104616897,
+          "backcast": 0.053577913621176886,
           "mean": null,
           "std": null
         },
         {
           "date": "2024-11-01",
           "actual": 0.0640934099101429,
-          "backcast": 0.05048133208189037,
+          "backcast": 0.05047957644725245,
           "mean": null,
           "std": null
         },
         {
           "date": "2024-12-01",
           "actual": 0.07873286564217263,
-          "backcast": 0.058376126459382144,
+          "backcast": 0.058378146988544495,
           "mean": null,
           "std": null
         },
         {
           "date": "2025-01-01",
           "actual": 0.01705713182850377,
-          "backcast": 0.07005224194585571,
+          "backcast": 0.07005735372746132,
           "mean": null,
           "std": null
         },
         {
           "date": "2025-02-01",
           "actual": 0.027073468356772157,
-          "backcast": 0.041256933606041477,
+          "backcast": 0.04124869617670874,
           "mean": null,
           "std": null
         },
         {
           "date": "2025-03-01",
           "actual": 0.02317089320002652,
-          "backcast": 0.033713500249609264,
+          "backcast": 0.03370694922820796,
           "mean": null,
           "std": null
         },
         {
           "date": "2025-04-01",
           "actual": 0.020253019015315843,
-          "backcast": 0.028128826318968212,
+          "backcast": 0.02812375466995457,
           "mean": null,
           "std": null
         },
         {
           "date": "2025-05-01",
           "actual": 0.014907693446672088,
-          "backcast": 0.023978436890848363,
+          "backcast": 0.0239745594541776,
           "mean": null,
           "std": null
         },
         {
           "date": "2025-06-01",
           "actual": 0.030505906147083373,
-          "backcast": 0.019138356577537964,
+          "backcast": 0.01913476928550845,
           "mean": null,
           "std": null
         },
         {
           "date": "2025-07-01",
           "actual": 0.033873328537051384,
-          "backcast": 0.02555827210692316,
+          "backcast": 0.025558923772196155,
           "mean": null,
           "std": null
         },
         {
           "date": "2025-08-01",
           "actual": 0.012834538787252603,
-          "backcast": 0.030333413642145802,
+          "backcast": 0.03033539077431308,
           "mean": null,
           "std": null
         },
         {
           "date": "2025-09-01",
           "actual": 0.020825334576568766,
-          "backcast": 0.020877277813733566,
+          "backcast": 0.020874663914790367,
           "mean": null,
           "std": null
         },
         {
           "date": "2025-10-01",
           "actual": 0.025206032212837348,
-          "backcast": 0.020995925407126234,
+          "backcast": 0.020994719713132323,
           "mean": null,
           "std": null
         },
         {
           "date": "2025-11-01",
           "actual": 0.016354064690131898,
-          "backcast": 0.023468703240126607,
+          "backcast": 0.023468996372928968,
           "mean": null,
           "std": null
         },
         {
           "date": "2025-12-01",
           "actual": 0.024006479044341056,
-          "backcast": 0.01970136526705777,
+          "backcast": 0.019700061136183264,
           "mean": null,
           "std": null
         },
         {
           "date": "2026-01-01",
           "actual": 0.024959995623452746,
-          "backcast": 0.0222158925859443,
+          "backcast": 0.022216156133869413,
           "mean": null,
           "std": null
         },
         {
           "date": "2026-02-01",
           "actual": 0.03410149741770785,
-          "backcast": 0.023883556513899052,
+          "backcast": 0.023884223423370057,
           "mean": null,
           "std": null
         },
         {
           "date": "2026-03-01",
           "actual": 0.030751409924965722,
-          "backcast": 0.029688078717756233,
+          "backcast": 0.029690440675821266,
           "mean": null,
           "std": null
         },
         {
           "date": "2026-04-01",
           "actual": 0.03646361593381453,
-          "backcast": 0.03047328382519756,
+          "backcast": 0.03047458379568459,
           "mean": null,
           "std": null
         },
         {
           "date": "2026-05-01",
           "actual": 0.03267991193400355,
-          "backcast": 0.033982574596241454,
+          "backcast": 0.03398438808684084,
           "mean": null,
           "std": null
         },
         {
           "date": "2026-06-01",
           "actual": 0.04029713716626526,
-          "backcast": 0.03348605907913784,
+          "backcast": 0.03348664310029099,
           "mean": null,
           "std": null
         },
         {
           "date": "2026-07-01",
           "actual": 0.042623289117539764,
-          "backcast": 0.037464358345669455,
+          "backcast": 0.03746601947133354,
           "mean": null,
           "std": null
         },
         {
           "date": "2026-08-01",
           "actual": 0.03869913820406401,
-          "backcast": 0.04055383716424871,
+          "backcast": 0.0405556642808616,
           "mean": null,
           "std": null
         },
         {
           "date": "2026-09-01",
-          "actual": 0.04574410568627907,
-          "backcast": 0.039789373551497274,
+          "actual": 0.04319866213098633,
+          "backcast": 0.03978986817346737,
           "mean": null,
           "std": null
         },
@@ -10218,99 +10204,99 @@
           "date": "2026-10-01",
           "actual": null,
           "backcast": null,
-          "mean": 0.04332905034952681,
-          "std": 0.010543252168819926
+          "mean": 0.04192505289384761,
+          "std": 0.010530724736767881
         },
         {
           "date": "2026-11-01",
           "actual": null,
           "backcast": null,
-          "mean": 0.0436021797535092,
-          "std": 0.0120422468117972
+          "mean": 0.04218961982705661,
+          "std": 0.012028965826145361
         },
         {
           "date": "2026-12-01",
           "actual": null,
           "backcast": null,
-          "mean": 0.043875309157491584,
-          "std": 0.013389520757828214
+          "mean": 0.042454186760265605,
+          "std": 0.013375478198800828
         },
         {
           "date": "2027-01-01",
           "actual": null,
           "backcast": null,
-          "mean": 0.04414843856147397,
-          "std": 0.014627060063747815
+          "mean": 0.0427187536934746,
+          "std": 0.014612269086575692
         },
         {
           "date": "2027-02-01",
           "actual": null,
           "backcast": null,
-          "mean": 0.044421567965456356,
-          "std": 0.015780703865724822
+          "mean": 0.0429833206266836,
+          "std": 0.015765184460041114
         },
         {
           "date": "2027-03-01",
           "actual": null,
           "backcast": null,
-          "mean": 0.04469469736943874,
-          "std": 0.0168676761161964
+          "mean": 0.043247887559892596,
+          "std": 0.01685144997990754
         },
         {
           "date": "2027-04-01",
           "actual": null,
           "backcast": null,
-          "mean": 0.04496782677342113,
-          "std": 0.017900127976275163
+          "mean": 0.04351245449310159,
+          "std": 0.01788321653769138
         },
         {
           "date": "2027-05-01",
           "actual": null,
           "backcast": null,
-          "mean": 0.045240956177403514,
-          "std": 0.018887003806454392
+          "mean": 0.04377702142631059,
+          "std": 0.018869427462482016
         },
         {
           "date": "2027-06-01",
           "actual": null,
           "backcast": null,
-          "mean": 0.0455140855813859,
-          "std": 0.01983510870864654
+          "mean": 0.04404158835951959,
+          "std": 0.01981688656893188
         },
         {
           "date": "2027-07-01",
           "actual": null,
           "backcast": null,
-          "mean": 0.04578721498536829,
-          "std": 0.020749759081309358
+          "mean": 0.044306155292728584,
+          "std": 0.020730908930457825
         },
         {
           "date": "2027-08-01",
           "actual": null,
           "backcast": null,
-          "mean": 0.04606034438935067,
-          "std": 0.02163519938432801
+          "mean": 0.04457072222593758,
+          "std": 0.021615737737347557
         },
         {
           "date": "2027-09-01",
           "actual": null,
           "backcast": null,
-          "mean": 0.04633347379333306,
-          "std": 0.0224948801987143
+          "mean": 0.04483528915914658,
+          "std": 0.022474822393143162
         },
         {
           "date": "2027-10-01",
           "actual": null,
           "backcast": null,
-          "mean": 0.046606603197315445,
-          "std": 0.02333165010165304
+          "mean": 0.045099856092355575,
+          "std": 0.02331101040024651
         },
         {
           "date": "2027-11-01",
           "actual": null,
           "backcast": null,
-          "mean": 0.04687973260129783,
-          "std": 0.024147891887345816
+          "mean": 0.04536442302556457,
+          "std": 0.02412668357934544
         }
       ]
     },
