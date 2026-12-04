@@ -1,61 +1,61 @@
 {
-  "generated_at": "2026-11-27T13:12:47.955758+00:00",
+  "generated_at": "2026-12-04T13:12:56.747074+00:00",
   "categories": [
     {
       "category": "food",
-      "intercept": 0.0027697260119339123,
+      "intercept": 0.0028910994501761566,
       "drivers": [
         {
           "driver": "household.food.real_yoy",
           "label_ja": "食料 前値(自己相関)",
-          "coef": 0.45863389384063274,
+          "coef": 0.458334040991722,
           "lag_months": 2
         },
         {
           "driver": "cpi.food",
           "label_ja": "食料価格(CPI)",
-          "coef": -0.1889981563956549,
+          "coef": -0.18925750441522649,
           "lag_months": 1
         },
         {
           "driver": "cao.cci.attitude",
           "label_ja": "消費者態度指数",
-          "coef": -0.000058504760424019875,
+          "coef": -0.00006179044128100191,
           "lag_months": 1
         },
         {
           "driver": "cao.watcher.outlook",
           "label_ja": "景気ウォッチャー先行きDI",
-          "coef": 0.00005902942274260647,
+          "coef": 0.00005930569226610798,
           "lag_months": 1
         },
         {
           "driver": "weather.summer_days",
           "label_ja": "真夏日割合",
-          "coef": 0.00034929400845976375,
+          "coef": 0.000046780887520522904,
           "lag_months": 1
         },
         {
           "driver": "weather.heavy_rain_days",
           "label_ja": "豪雨日割合",
-          "coef": -0.035962917493378155,
+          "coef": -0.038751592694484326,
           "lag_months": 1
         },
         {
           "driver": "fut.wheat_jpy",
           "label_ja": "小麦先物(円建て)",
-          "coef": -0.006679914779412159,
+          "coef": -0.006707378570111006,
           "lag_months": 2
         },
         {
           "driver": "fut.sugar_jpy",
           "label_ja": "砂糖先物(円建て)",
-          "coef": -0.013560981021970155,
+          "coef": -0.013575408811258544,
           "lag_months": 2
         }
       ],
-      "r2": 0.5951639886252591,
-      "resid_std": 0.009312589287717069,
+      "r2": 0.5952963742486455,
+      "resid_std": 0.00931106650601164,
       "model_version": "v1",
       "data_vintage": "2026-11-01"
     },
