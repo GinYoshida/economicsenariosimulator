@@ -1,109 +1,109 @@
 {
-  "generated_at": "2026-12-04T13:12:56.747074+00:00",
+  "generated_at": "2026-12-11T13:14:39.786308+00:00",
   "categories": [
     {
       "category": "food",
-      "intercept": 0.0028910994501761566,
+      "intercept": 0.002772375919174442,
       "drivers": [
         {
           "driver": "household.food.real_yoy",
           "label_ja": "食料 前値(自己相関)",
-          "coef": 0.458334040991722,
+          "coef": 0.4573034813798679,
           "lag_months": 2
         },
         {
           "driver": "cpi.food",
           "label_ja": "食料価格(CPI)",
-          "coef": -0.18925750441522649,
+          "coef": -0.18812169002392617,
           "lag_months": 1
         },
         {
           "driver": "cao.cci.attitude",
           "label_ja": "消費者態度指数",
-          "coef": -0.00006179044128100191,
+          "coef": -0.00005370233708273171,
           "lag_months": 1
         },
         {
           "driver": "cao.watcher.outlook",
           "label_ja": "景気ウォッチャー先行きDI",
-          "coef": 0.00005930569226610798,
+          "coef": 0.00005391779815549161,
           "lag_months": 1
         },
         {
           "driver": "weather.summer_days",
           "label_ja": "真夏日割合",
-          "coef": 0.000046780887520522904,
+          "coef": 0.00025589790682995146,
           "lag_months": 1
         },
         {
           "driver": "weather.heavy_rain_days",
           "label_ja": "豪雨日割合",
-          "coef": -0.038751592694484326,
+          "coef": -0.035420240701508544,
           "lag_months": 1
         },
         {
           "driver": "fut.wheat_jpy",
           "label_ja": "小麦先物(円建て)",
-          "coef": -0.006707378570111006,
+          "coef": -0.006407946422734893,
           "lag_months": 2
         },
         {
           "driver": "fut.sugar_jpy",
           "label_ja": "砂糖先物(円建て)",
-          "coef": -0.013575408811258544,
+          "coef": -0.013529387497585988,
           "lag_months": 2
         }
       ],
-      "r2": 0.5952963742486455,
-      "resid_std": 0.00931106650601164,
+      "r2": 0.5936155335683599,
+      "resid_std": 0.009295554553714646,
       "model_version": "v1",
-      "data_vintage": "2026-11-01"
+      "data_vintage": "2026-12-01"
     },
     {
       "category": "clothing",
-      "intercept": -0.1847948870600933,
+      "intercept": -0.1852342579176863,
       "drivers": [
         {
           "driver": "household.clothing.real_yoy",
           "label_ja": "衣料 前値(自己相関)",
-          "coef": 0.46200398409941945,
+          "coef": 0.46829606695224557,
           "lag_months": 2
         },
         {
           "driver": "cpi.clothing",
           "label_ja": "被服価格(CPI)",
-          "coef": -0.6600062008956954,
+          "coef": -0.6467786466684081,
           "lag_months": 1
         },
         {
           "driver": "wage.cash_earnings",
           "label_ja": "現金給与総額(名目)",
-          "coef": 0.4720694146152137,
+          "coef": 0.42738780604581195,
           "lag_months": 2
         },
         {
           "driver": "cao.cci.attitude",
           "label_ja": "消費者態度指数",
-          "coef": 3.19374881750168e-6,
+          "coef": 0.000014791075434402847,
           "lag_months": 1
         },
         {
           "driver": "cao.watcher.current",
           "label_ja": "景気ウォッチャー現状DI",
-          "coef": 0.0035594914641471622,
+          "coef": 0.003568865479042758,
           "lag_months": 1
         },
         {
           "driver": "fut.cotton_jpy",
           "label_ja": "綿先物(円建て)",
-          "coef": 0.0287420972388455,
+          "coef": 0.027739323454595344,
           "lag_months": 2
         }
       ],
-      "r2": 0.5756295683567513,
-      "resid_std": 0.041717389827590136,
+      "r2": 0.5734384978226122,
+      "resid_std": 0.041765280084293636,
       "model_version": "v1",
-      "data_vintage": "2026-11-01"
+      "data_vintage": "2026-12-01"
     }
   ]
 }
