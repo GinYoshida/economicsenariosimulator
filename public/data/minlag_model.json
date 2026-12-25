@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T13:11:48.938779+00:00",
+  "generated_at": "2026-12-25T13:12:28.844509+00:00",
   "data_vintage": "2026-12-01",
   "categories": [
     {
@@ -70,55 +70,55 @@
     {
       "category": "clothing",
       "intercept_by_month": [
-        -0.0738280024434581,
-        -0.07927640481747154,
-        -0.08301398953756405,
-        -0.07428585523002718,
-        -0.06896514331885412,
-        -0.08785856675110346,
-        -0.08490853616158746,
-        -0.08496567352481287,
-        -0.0787482600638369,
-        -0.08632976897805392,
-        -0.08518700599438325,
-        -0.09064085326049873
+        -0.07383482095417263,
+        -0.07928438911309474,
+        -0.08302377064174751,
+        -0.07429621200712931,
+        -0.06897636451258618,
+        -0.0878742903150252,
+        -0.08492166776825684,
+        -0.08497327087245113,
+        -0.07876101477894965,
+        -0.08631321910251231,
+        -0.08519728450299068,
+        -0.09065377827134587
       ],
-      "ar_coef": 0.732842004778884,
+      "ar_coef": 0.7327142977771682,
       "ar_driver": "household.clothing.real_yoy",
       "drivers": [
         {
           "driver": "cpi.clothing",
           "label_ja": "被服価格(CPI)",
           "unit": "index",
-          "coef": -0.7925879284478672
+          "coef": -0.7932700754612415
         },
         {
           "driver": "wage.cash_earnings",
           "label_ja": "現金給与総額(名目)",
           "unit": "yen",
-          "coef": 0.28412354806920576
+          "coef": 0.2854541194292829
         },
         {
           "driver": "cao.cci.attitude",
           "label_ja": "消費者態度指数",
           "unit": "index",
-          "coef": -0.0005486116647798805
+          "coef": -0.0005481783482093463
         },
         {
           "driver": "cao.watcher.current",
           "label_ja": "景気ウォッチャー現状DI",
           "unit": "di",
-          "coef": 0.0022816643134187554
+          "coef": 0.0022814014901232985
         },
         {
           "driver": "fut.cotton_jpy",
           "label_ja": "綿先物(円建て)",
           "unit": "",
-          "coef": -0.004948898753303841
+          "coef": -0.004954743117006986
         }
       ],
-      "r2": 0.7183965826039536,
-      "resid_std": 0.03381045754365651
+      "r2": 0.7184337945444408,
+      "resid_std": 0.03380822356100037
     }
   ],
   "fit": [
@@ -978,997 +978,997 @@
       "category": "clothing",
       "date": "2013-01-01",
       "actual": -0.004267943552634194,
-      "predicted": 0.009395167381214056
+      "predicted": 0.009394879333086345
     },
     {
       "category": "clothing",
       "date": "2013-02-01",
       "actual": -0.0076284357166958765,
-      "predicted": 0.014831660796933668
+      "predicted": 0.014822230443293977
     },
     {
       "category": "clothing",
       "date": "2013-03-01",
       "actual": 0.021693004155165358,
-      "predicted": 0.017054553976559875
+      "predicted": 0.01703884072380235
     },
     {
       "category": "clothing",
       "date": "2013-04-01",
       "actual": 0.045648800710147354,
-      "predicted": 0.04218599375181149
+      "predicted": 0.042177362223121434
     },
     {
       "category": "clothing",
       "date": "2013-05-01",
       "actual": 0.056056457282662585,
-      "predicted": 0.06208726888305881
+      "predicted": 0.0620746973967303
     },
     {
       "category": "clothing",
       "date": "2013-06-01",
       "actual": 0.05192979380382071,
-      "predicted": 0.0469860809158715
+      "predicted": 0.04697586739367754
     },
     {
       "category": "clothing",
       "date": "2013-07-01",
       "actual": 0.04636401279551846,
-      "predicted": 0.03620760848502147
+      "predicted": 0.03618600194144915
     },
     {
       "category": "clothing",
       "date": "2013-08-01",
       "actual": 0.028257457518783835,
-      "predicted": 0.02810403500211417
+      "predicted": 0.028079752999827207
     },
     {
       "category": "clothing",
       "date": "2013-09-01",
       "actual": 0.028437560386988525,
-      "predicted": 0.02432784429662735
+      "predicted": 0.0243090909879993
     },
     {
       "category": "clothing",
       "date": "2013-10-01",
       "actual": 0.03829509531602319,
-      "predicted": 0.0180122659352121
+      "predicted": 0.018025122634876156
     },
     {
       "category": "clothing",
       "date": "2013-11-01",
       "actual": 0.029660623133972813,
-      "predicted": 0.032639881418367545
+      "predicted": 0.03263416083458545
     },
     {
       "category": "clothing",
       "date": "2013-12-01",
       "actual": 0.0043100178514193415,
-      "predicted": 0.025798899507651477
+      "predicted": 0.025795111817197985
     },
     {
       "category": "clothing",
       "date": "2014-01-01",
       "actual": 0.058651740821208664,
-      "predicted": 0.022600680449100366
+      "predicted": 0.022592754273115384
     },
     {
       "category": "clothing",
       "date": "2014-02-01",
       "actual": 0.0315784797136218,
-      "predicted": 0.0465996808048192
+      "predicted": 0.0465790727885754
     },
     {
       "category": "clothing",
       "date": "2014-03-01",
       "actual": 0.0709031718078751,
-      "predicted": 0.04902634144548289
+      "predicted": 0.04902278965683646
     },
     {
       "category": "clothing",
       "date": "2014-04-01",
       "actual": -0.00908164725616741,
-      "predicted": 0.026878991166625857
+      "predicted": 0.026862128471492788
     },
     {
       "category": "clothing",
       "date": "2014-05-01",
       "actual": 0.007130284629002781,
-      "predicted": -0.01811189830369573
+      "predicted": -0.018123470902651463
     },
     {
       "category": "clothing",
       "date": "2014-06-01",
       "actual": -0.040537403858797484,
-      "predicted": -0.013858151793370882
+      "predicted": -0.013863699356437144
     },
     {
       "category": "clothing",
       "date": "2014-07-01",
       "actual": -0.04566199717471919,
-      "predicted": -0.03479850329085028
+      "predicted": -0.03477979796827263
     },
     {
       "category": "clothing",
       "date": "2014-08-01",
       "actual": -0.022453926983964756,
-      "predicted": -0.054284401389849905
+      "predicted": -0.0542857425383002
     },
     {
       "category": "clothing",
       "date": "2014-09-01",
       "actual": -0.02485127268206322,
-      "predicted": -0.02906630410186671
+      "predicted": -0.02907737115661345
     },
     {
       "category": "clothing",
       "date": "2014-10-01",
       "actual": -0.02287592062887278,
-      "predicted": -0.05250216994913072
+      "predicted": -0.05249245191531437
     },
     {
       "category": "clothing",
       "date": "2014-11-01",
       "actual": -0.034255470948071465,
-      "predicted": -0.05925228616539443
+      "predicted": -0.05927394792349096
     },
     {
       "category": "clothing",
       "date": "2014-12-01",
       "actual": -0.02830230145972405,
-      "predicted": -0.05658361799480267
+      "predicted": -0.05658902188629979
     },
     {
       "category": "clothing",
       "date": "2015-01-01",
       "actual": -0.058846414810103775,
-      "predicted": -0.047371047503995053
+      "predicted": -0.047398007507603104
     },
     {
       "category": "clothing",
       "date": "2015-02-01",
       "actual": -0.052709578331118966,
-      "predicted": -0.06540281524677086
+      "predicted": -0.06543384036398499
     },
     {
       "category": "clothing",
       "date": "2015-03-01",
       "actual": -0.09992272502091586,
-      "predicted": -0.06000369362068732
+      "predicted": -0.06003939638785118
     },
     {
       "category": "clothing",
       "date": "2015-04-01",
       "actual": -0.018904157742237082,
-      "predicted": -0.06480141054819412
+      "predicted": -0.06481086261969886
     },
     {
       "category": "clothing",
       "date": "2015-05-01",
       "actual": -0.019125358959298344,
-      "predicted": 0.001884717040689654
+      "predicted": 0.001865520619152794
     },
     {
       "category": "clothing",
       "date": "2015-06-01",
       "actual": -0.013184487493539546,
-      "predicted": -0.0354575696620854
+      "predicted": -0.03552569631273232
     },
     {
       "category": "clothing",
       "date": "2015-07-01",
       "actual": -0.03634406393503823,
-      "predicted": -0.012801047049738126
+      "predicted": -0.01282263689001785
     },
     {
       "category": "clothing",
       "date": "2015-08-01",
       "actual": -0.05536749224128653,
-      "predicted": -0.037289131244643524
+      "predicted": -0.03730836303088809
     },
     {
       "category": "clothing",
       "date": "2015-09-01",
       "actual": -0.013539558414574918,
-      "predicted": -0.05106937460151583
+      "predicted": -0.051093529347533036
     },
     {
       "category": "clothing",
       "date": "2015-10-01",
       "actual": -0.03773143058510853,
-      "predicted": -0.024178049113551425
+      "predicted": -0.024172789092387077
     },
     {
       "category": "clothing",
       "date": "2015-11-01",
       "actual": -0.06769323960252482,
-      "predicted": -0.05121250670223975
+      "predicted": -0.051234926567182176
     },
     {
       "category": "clothing",
       "date": "2015-12-01",
       "actual": -0.12079275435534291,
-      "predicted": -0.07224157222742067
+      "predicted": -0.07227184874054864
     },
     {
       "category": "clothing",
       "date": "2016-01-01",
       "actual": -0.12014572057451516,
-      "predicted": -0.09332216784617196
+      "predicted": -0.09331709762962195
     },
     {
       "category": "clothing",
       "date": "2016-02-01",
       "actual": -0.09535886470719239,
-      "predicted": -0.10658188049972049
+      "predicted": -0.10657340269158343
     },
     {
       "category": "clothing",
       "date": "2016-03-01",
       "actual": -0.08025207286278946,
-      "predicted": -0.08549995089150507
+      "predicted": -0.0854847608731741
     },
     {
       "category": "clothing",
       "date": "2016-04-01",
       "actual": -0.095820299664847,
-      "predicted": -0.07655331653396501
+      "predicted": -0.07656146015986365
     },
     {
       "category": "clothing",
       "date": "2016-05-01",
       "actual": -0.06493965583878529,
-      "predicted": -0.0833448061930736
+      "predicted": -0.08335138543220903
     },
     {
       "category": "clothing",
       "date": "2016-06-01",
       "actual": -0.03179516416047686,
-      "predicted": -0.07755619706745859
+      "predicted": -0.0775482340474163
     },
     {
       "category": "clothing",
       "date": "2016-07-01",
       "actual": -0.020582259312240114,
-      "predicted": -0.0445721816806984
+      "predicted": -0.04457521762193445
     },
     {
       "category": "clothing",
       "date": "2016-08-01",
       "actual": -0.07353474512777695,
-      "predicted": -0.04024761974893422
+      "predicted": -0.04025915829559732
     },
     {
       "category": "clothing",
       "date": "2016-09-01",
       "actual": -0.11128057122857841,
-      "predicted": -0.06986240864303242
+      "predicted": -0.06986637364855805
     },
     {
       "category": "clothing",
       "date": "2016-10-01",
       "actual": -0.08837896534032604,
-      "predicted": -0.09859318662080853
+      "predicted": -0.09856093106367789
     },
     {
       "category": "clothing",
       "date": "2016-11-01",
       "actual": -0.06290291944229527,
-      "predicted": -0.07172648699556938
+      "predicted": -0.0717205562261951
     },
     {
       "category": "clothing",
       "date": "2016-12-01",
       "actual": -0.02185399157935819,
-      "predicted": -0.04999959838889106
+      "predicted": -0.04999341022178738
     },
     {
       "category": "clothing",
       "date": "2017-01-01",
       "actual": -0.01466420198226659,
-      "predicted": -0.014714897363409626
+      "predicted": -0.014715092622661317
     },
     {
       "category": "clothing",
       "date": "2017-02-01",
       "actual": -0.014802272772390731,
-      "predicted": -0.017895750794143545
+      "predicted": -0.01790207249243326
     },
     {
       "category": "clothing",
       "date": "2017-03-01",
       "actual": -0.003451690362011206,
-      "predicted": -0.010823175246382433
+      "predicted": -0.010830595178424898
     },
     {
       "category": "clothing",
       "date": "2017-04-01",
       "actual": -0.004794929251527395,
-      "predicted": 0.01243266249136478
+      "predicted": 0.012434496127790337
     },
     {
       "category": "clothing",
       "date": "2017-05-01",
       "actual": -0.030680832083437304,
-      "predicted": 0.016347647164244375
+      "predicted": 0.016352405686640106
     },
     {
       "category": "clothing",
       "date": "2017-06-01",
       "actual": -0.0641235769609032,
-      "predicted": -0.026377323696323625
+      "predicted": -0.026382172782380614
     },
     {
       "category": "clothing",
       "date": "2017-07-01",
       "actual": -0.04858735247545646,
-      "predicted": -0.04379475781768255
+      "predicted": -0.04379984214366586
     },
     {
       "category": "clothing",
       "date": "2017-08-01",
       "actual": -0.011363437343523186,
-      "predicted": -0.039207715390178886
+      "predicted": -0.03919912288697911
     },
     {
       "category": "clothing",
       "date": "2017-09-01",
       "actual": 0.023412129278884104,
-      "predicted": 0.003214896459692626
+      "predicted": 0.0032242288445056555
     },
     {
       "category": "clothing",
       "date": "2017-10-01",
       "actual": -0.005157922476503522,
-      "predicted": 0.01515525885698435
+      "predicted": 0.015181335276358413
     },
     {
       "category": "clothing",
       "date": "2017-11-01",
       "actual": 0.013413480759497184,
-      "predicted": 0.006925014037072588
+      "predicted": 0.006936743172478804
     },
     {
       "category": "clothing",
       "date": "2017-12-01",
       "actual": 0.010821072964404821,
-      "predicted": 0.017555003889704893
+      "predicted": 0.01755786213031897
     },
     {
       "category": "clothing",
       "date": "2018-01-01",
       "actual": 0.008076249869712337,
-      "predicted": 0.014700978284035604
+      "predicted": 0.01470653440792459
     },
     {
       "category": "clothing",
       "date": "2018-02-01",
       "actual": 0.0007609127808855254,
-      "predicted": 0.008189451435103925
+      "predicted": 0.00819569999020446
     },
     {
       "category": "clothing",
       "date": "2018-03-01",
       "actual": 0.014041264743105075,
-      "predicted": 0.013626833087339044
+      "predicted": 0.013645236837103475
     },
     {
       "category": "clothing",
       "date": "2018-04-01",
       "actual": 0.017691341417914175,
-      "predicted": 0.026028776121988673
+      "predicted": 0.026024881732071167
     },
     {
       "category": "clothing",
       "date": "2018-05-01",
       "actual": -0.0019302308051066068,
-      "predicted": 0.02669345859558589
+      "predicted": 0.026703171912519322
     },
     {
       "category": "clothing",
       "date": "2018-06-01",
       "actual": -0.010491417576216558,
-      "predicted": 0.0018545984192732956
+      "predicted": 0.0018823921847564151
     },
     {
       "category": "clothing",
       "date": "2018-07-01",
       "actual": -0.03989720061673496,
-      "predicted": -0.012085916642671682
+      "predicted": -0.012077294945807338
     },
     {
       "category": "clothing",
       "date": "2018-08-01",
       "actual": -0.01597394055976405,
-      "predicted": -0.029175660595840834
+      "predicted": -0.029163339907307295
     },
     {
       "category": "clothing",
       "date": "2018-09-01",
       "actual": -0.01707292417194765,
-      "predicted": -0.009849605141282552
+      "predicted": -0.009846649910173116
     },
     {
       "category": "clothing",
       "date": "2018-10-01",
       "actual": 0.00017091973279725892,
-      "predicted": -0.015097680853920353
+      "predicted": -0.015060737021744867
     },
     {
       "category": "clothing",
       "date": "2018-11-01",
       "actual": -0.0042585701744647,
-      "predicted": 0.005451718265939903
+      "predicted": 0.0054692334547636196
     },
     {
       "category": "clothing",
       "date": "2018-12-01",
       "actual": 0.009356007993541379,
-      "predicted": -0.00365435892045661
+      "predicted": -0.0036405961995156083
     },
     {
       "category": "clothing",
       "date": "2019-01-01",
       "actual": 0.016751955420254316,
-      "predicted": 0.006109652033795224
+      "predicted": 0.006097965266769992
     },
     {
       "category": "clothing",
       "date": "2019-02-01",
       "actual": 0.016979254846313723,
-      "predicted": 0.013976670079649423
+      "predicted": 0.01396344853159523
     },
     {
       "category": "clothing",
       "date": "2019-03-01",
       "actual": -0.009294219423626479,
-      "predicted": 0.009149542050037401
+      "predicted": 0.009124375343808555
     },
     {
       "category": "clothing",
       "date": "2019-04-01",
       "actual": -0.012322325685438376,
-      "predicted": 0.0028245559742384463
+      "predicted": 0.0028148745033027694
     },
     {
       "category": "clothing",
       "date": "2019-05-01",
       "actual": 0.009179841537193867,
-      "predicted": 0.003161327666444891
+      "predicted": 0.003153146425404166
     },
     {
       "category": "clothing",
       "date": "2019-06-01",
       "actual": 0.02553644332668999,
-      "predicted": -0.001889673967616981
+      "predicted": -0.0018957752371606962
     },
     {
       "category": "clothing",
       "date": "2019-07-01",
       "actual": 0.03194416390238727,
-      "predicted": 0.0019403424373314326
+      "predicted": 0.0019164086180221418
     },
     {
       "category": "clothing",
       "date": "2019-08-01",
       "actual": 0.025350234698151636,
-      "predicted": 0.011492965218611845
+      "predicted": 0.01148271964579746
     },
     {
       "category": "clothing",
       "date": "2019-09-01",
       "actual": 0.07238803097263041,
-      "predicted": 0.02875254432558727
+      "predicted": 0.028747701724194524
     },
     {
       "category": "clothing",
       "date": "2019-10-01",
       "actual": 0.04862333310897051,
-      "predicted": 0.017173470199296714
+      "predicted": 0.01718113600827914
     },
     {
       "category": "clothing",
       "date": "2019-11-01",
       "actual": 0.011961891031016395,
-      "predicted": 0.009792480177504809
+      "predicted": 0.009776636786996001
     },
     {
       "category": "clothing",
       "date": "2019-12-01",
       "actual": -0.07942304899834385,
-      "predicted": -0.023393492916422724
+      "predicted": -0.023413587710223602
     },
     {
       "category": "clothing",
       "date": "2020-01-01",
       "actual": -0.0641513869560378,
-      "predicted": -0.06892655786019578
+      "predicted": -0.06891144150951989
     },
     {
       "category": "clothing",
       "date": "2020-02-01",
       "actual": -0.0669957714220087,
-      "predicted": -0.09564179486815753
+      "predicted": -0.0956296882332313
     },
     {
       "category": "clothing",
       "date": "2020-03-01",
       "actual": -0.12433335930718648,
-      "predicted": -0.12563665624706902
+      "predicted": -0.12563578225969158
     },
     {
       "category": "clothing",
       "date": "2020-04-01",
       "actual": -0.1996117318347083,
-      "predicted": -0.16733165082217866
+      "predicted": -0.16733564653445943
     },
     {
       "category": "clothing",
       "date": "2020-05-01",
       "actual": -0.27199503469688624,
-      "predicted": -0.20777042982587224
+      "predicted": -0.2077896706036117
     },
     {
       "category": "clothing",
       "date": "2020-06-01",
       "actual": -0.1956937598324824,
-      "predicted": -0.22076188044029493
+      "predicted": -0.22077562447398863
     },
     {
       "category": "clothing",
       "date": "2020-07-01",
       "actual": -0.16796431389354113,
-      "predicted": -0.1604148733979721
+      "predicted": -0.1604317842781776
     },
     {
       "category": "clothing",
       "date": "2020-08-01",
       "actual": -0.1392776430370037,
-      "predicted": -0.13734817838444296
+      "predicted": -0.13735960228926375
     },
     {
       "category": "clothing",
       "date": "2020-09-01",
       "actual": -0.21911393600841692,
-      "predicted": -0.10247525788729014
+      "predicted": -0.10249351431657638
     },
     {
       "category": "clothing",
       "date": "2020-10-01",
       "actual": -0.14088310623196784,
-      "predicted": -0.14706355771832852
+      "predicted": -0.14703055681312066
     },
     {
       "category": "clothing",
       "date": "2020-11-01",
       "actual": -0.13396447302386907,
-      "predicted": -0.11081685491458479
+      "predicted": -0.11083107681824834
     },
     {
       "category": "clothing",
       "date": "2020-12-01",
       "actual": -0.07972739164698968,
-      "predicted": -0.1372225154144009
+      "predicted": -0.13725392564081093
     },
     {
       "category": "clothing",
       "date": "2021-01-01",
       "actual": -0.18568766736238007,
-      "predicted": -0.09934371382908119
+      "predicted": -0.09935729473732656
     },
     {
       "category": "clothing",
       "date": "2021-02-01",
       "actual": -0.18507825446252968,
-      "predicted": -0.15497617973187755
+      "predicted": -0.1549686907270475
     },
     {
       "category": "clothing",
       "date": "2021-03-01",
       "actual": -0.1340283847184245,
-      "predicted": -0.13483559933462327
+      "predicted": -0.13482177406378007
     },
     {
       "category": "clothing",
       "date": "2021-04-01",
       "actual": 0.018229161303122927,
-      "predicted": -0.10930837442548494
+      "predicted": -0.10928205694119687
     },
     {
       "category": "clothing",
       "date": "2021-05-01",
       "actual": 0.11829543921030378,
-      "predicted": 0.00035104648522885085
+      "predicted": 0.00036392834303974886
     },
     {
       "category": "clothing",
       "date": "2021-06-01",
       "actual": 0.051984008838154704,
-      "predicted": 0.0704377563840841
+      "predicted": 0.07040625490198632
     },
     {
       "category": "clothing",
       "date": "2021-07-01",
       "actual": -0.00009162886694839371,
-      "predicted": 0.031821852878474735
+      "predicted": 0.03180662881842049
     },
     {
       "category": "clothing",
       "date": "2021-08-01",
       "actual": -0.08667440615651027,
-      "predicted": -0.04368025638937555
+      "predicted": -0.04368046573983173
     },
     {
       "category": "clothing",
       "date": "2021-09-01",
       "actual": -0.062147028866768296,
-      "predicted": -0.07172200392038489
+      "predicted": -0.07171971703864721
     },
     {
       "category": "clothing",
       "date": "2021-10-01",
       "actual": -0.09958168630961184,
-      "predicted": -0.02697148715864095
+      "predicted": -0.026944709128457735
     },
     {
       "category": "clothing",
       "date": "2021-11-01",
       "actual": -0.025212787286800282,
-      "predicted": -0.048797002200554614
+      "predicted": -0.04878705184163945
     },
     {
       "category": "clothing",
       "date": "2021-12-01",
       "actual": 0.012130490298537818,
-      "predicted": -0.00166697449422816
+      "predicted": -0.0016861641828275903
     },
     {
       "category": "clothing",
       "date": "2022-01-01",
       "actual": 0.06139913864604855,
-      "predicted": -0.021738813244664396
+      "predicted": -0.021737516991311018
     },
     {
       "category": "clothing",
       "date": "2022-02-01",
       "actual": -0.006719249911834924,
-      "predicted": 0.010428643825601228
+      "predicted": 0.010422776504238007
     },
     {
       "category": "clothing",
       "date": "2022-03-01",
       "actual": -0.011308819552976098,
-      "predicted": 0.0023165277320377764
+      "predicted": 0.0023261995952936487
     },
     {
       "category": "clothing",
       "date": "2022-04-01",
       "actual": -0.004307442601616973,
-      "predicted": 0.008197864167832358
+      "predicted": 0.008195767164172849
     },
     {
       "category": "clothing",
       "date": "2022-05-01",
       "actual": 0.06458109673153944,
-      "predicted": 0.023435185263399327
+      "predicted": 0.023428324601263747
     },
     {
       "category": "clothing",
       "date": "2022-06-01",
       "actual": 0.06364759750205333,
-      "predicted": 0.05675679456213216
+      "predicted": 0.05674910274781139
     },
     {
       "category": "clothing",
       "date": "2022-07-01",
       "actual": 0.037644704711178756,
-      "predicted": 0.031131848692028202
+      "predicted": 0.03111815085137805
     },
     {
       "category": "clothing",
       "date": "2022-08-01",
       "actual": 0.03441054202219126,
-      "predicted": 0.012301826009631547
+      "predicted": 0.01230098323962385
     },
     {
       "category": "clothing",
       "date": "2022-09-01",
       "actual": 0.05596257358471979,
-      "predicted": 0.03324712985931054
+      "predicted": 0.03324752041370074
     },
     {
       "category": "clothing",
       "date": "2022-10-01",
       "actual": 0.10370915332064364,
-      "predicted": 0.04056741458027327
+      "predicted": 0.04058016481919792
     },
     {
       "category": "clothing",
       "date": "2022-11-01",
       "actual": 0.03671267350626328,
-      "predicted": 0.07090601958039565
+      "predicted": 0.0708891790049079
     },
     {
       "category": "clothing",
       "date": "2022-12-01",
       "actual": 0.017222065674895076,
-      "predicted": 0.0213215969275128
+      "predicted": 0.021340072575935537
     },
     {
       "category": "clothing",
       "date": "2023-01-01",
       "actual": -0.012393685466930723,
-      "predicted": 0.004797751451619689
+      "predicted": 0.004779973456990008
     },
     {
       "category": "clothing",
       "date": "2023-02-01",
       "actual": 0.058685773308654765,
-      "predicted": -0.01231741687618837
+      "predicted": -0.01233569252621023
     },
     {
       "category": "clothing",
       "date": "2023-03-01",
       "actual": 0.058796545637453436,
-      "predicted": 0.045753116156420526
+      "predicted": 0.045730259946226814
     },
     {
       "category": "clothing",
       "date": "2023-04-01",
       "actual": 0.010703918343126265,
-      "predicted": 0.05288602823275544
+      "predicted": 0.052855512145315
     },
     {
       "category": "clothing",
       "date": "2023-05-01",
       "actual": -0.03560742239617428,
-      "predicted": 0.023750057107652656
+      "predicted": 0.023753213081067592
     },
     {
       "category": "clothing",
       "date": "2023-06-01",
       "actual": -0.05565294649235464,
-      "predicted": -0.0358175322708157
+      "predicted": -0.03582322017929846
     },
     {
       "category": "clothing",
       "date": "2023-07-01",
       "actual": -0.001101563410099593,
-      "predicted": -0.05077389993409283
+      "predicted": -0.050790798678527954
     },
     {
       "category": "clothing",
       "date": "2023-08-01",
       "actual": -0.012130077616222201,
-      "predicted": -0.015211406784620803
+      "predicted": -0.015234747085982374
     },
     {
       "category": "clothing",
       "date": "2023-09-01",
       "actual": -0.05877823048619868,
-      "predicted": -0.017308259201868778
+      "predicted": -0.01733248618787954
     },
     {
       "category": "clothing",
       "date": "2023-10-01",
       "actual": -0.1162526793876647,
-      "predicted": -0.055750883600521176
+      "predicted": -0.055725876304289705
     },
     {
       "category": "clothing",
       "date": "2023-11-01",
       "actual": -0.03234136207310181,
-      "predicted": -0.09645633888396782
+      "predicted": -0.09645948228899957
     },
     {
       "category": "clothing",
       "date": "2023-12-01",
       "actual": 0.004851943691339696,
-      "predicted": -0.040874500033454365
+      "predicted": -0.0408915835394975
     },
     {
       "category": "clothing",
       "date": "2024-01-01",
       "actual": 0.04065968987225216,
-      "predicted": 0.0010176542418195572
+      "predicted": 0.0010439158300162288
     },
     {
       "category": "clothing",
       "date": "2024-02-01",
       "actual": 0.020418148826853888,
-      "predicted": 0.03065930434860306
+      "predicted": 0.030678734449107195
     },
     {
       "category": "clothing",
       "date": "2024-03-01",
       "actual": 0.045582939276635,
-      "predicted": 0.020023417866839907
+      "predicted": 0.020040346902499964
     },
     {
       "category": "clothing",
       "date": "2024-04-01",
       "actual": 0.07661218321718637,
-      "predicted": 0.04407397688659946
+      "predicted": 0.04409706573255151
     },
     {
       "category": "clothing",
       "date": "2024-05-01",
       "actual": 0.037545769829360344,
-      "predicted": 0.06680750360430203
+      "predicted": 0.06683162711509871
     },
     {
       "category": "clothing",
       "date": "2024-06-01",
       "actual": 0.061694963331371255,
-      "predicted": 0.033056642512639595
+      "predicted": 0.033132122497986916
     },
     {
       "category": "clothing",
       "date": "2024-07-01",
       "actual": 0.0046684728953504395,
-      "predicted": 0.04915717417215622
+      "predicted": 0.04920546241202815
     },
     {
       "category": "clothing",
       "date": "2024-08-01",
       "actual": 0.027323683335621074,
-      "predicted": 0.006740464003764587
+      "predicted": 0.006789908179780632
     },
     {
       "category": "clothing",
       "date": "2024-09-01",
       "actual": 0.06201367977946567,
-      "predicted": 0.02282739397550726
+      "predicted": 0.022865960900146032
     },
     {
       "category": "clothing",
       "date": "2024-10-01",
       "actual": 0.03935526024287361,
-      "predicted": 0.03871772810157101
+      "predicted": 0.0387777695980087
     },
     {
       "category": "clothing",
       "date": "2024-11-01",
       "actual": -0.031445111565675275,
-      "predicted": 0.03179077440940109
+      "predicted": 0.03184629032441068
     },
     {
       "category": "clothing",
       "date": "2024-12-01",
       "actual": -0.0797908603859407,
-      "predicted": -0.02115538370387434
+      "predicted": -0.021076361648090583
     },
     {
       "category": "clothing",
       "date": "2025-01-01",
       "actual": -0.059258910043984835,
-      "predicted": -0.06467200695228571
+      "predicted": -0.06466028570116156
     },
     {
       "category": "clothing",
       "date": "2025-02-01",
       "actual": -0.053272409449242684,
-      "predicted": -0.0535738684947725
+      "predicted": -0.05355138977493876
     },
     {
       "category": "clothing",
       "date": "2025-03-01",
       "actual": -0.075436214715023,
-      "predicted": -0.04676823538919604
+      "predicted": -0.04675641482672607
     },
     {
       "category": "clothing",
       "date": "2025-04-01",
       "actual": -0.05465212279425602,
-      "predicted": -0.060701555861370576
+      "predicted": -0.060690090924855125
     },
     {
       "category": "clothing",
       "date": "2025-05-01",
       "actual": 0.014642253466955838,
-      "predicted": -0.040171721525509275
+      "predicted": -0.04016977370929369
     },
     {
       "category": "clothing",
       "date": "2025-06-01",
       "actual": 0.006530456950117484,
-      "predicted": -0.006672439424713461
+      "predicted": -0.006663471304808544
     },
     {
       "category": "clothing",
       "date": "2025-07-01",
       "actual": 0.011888016244505195,
-      "predicted": -0.007409264652172828
+      "predicted": -0.007393402537324192
     },
     {
       "category": "clothing",
       "date": "2025-08-01",
       "actual": 0.00005183789889340318,
-      "predicted": -0.009646935006233481
+      "predicted": -0.009655521741654724
     },
     {
       "category": "clothing",
       "date": "2025-09-01",
       "actual": -0.0064669437942969825,
-      "predicted": -0.0066882838639787945
+      "predicted": -0.006686198820669426
     },
     {
       "category": "clothing",
       "date": "2025-10-01",
       "actual": 0.008400212650759594,
-      "predicted": -0.014448463943847634
+      "predicted": -0.014411606865304787
     },
     {
       "category": "clothing",
       "date": "2025-11-01",
       "actual": 0.01674624978601909,
-      "predicted": -0.002823427926423011
+      "predicted": -0.0028242178123819017
     },
     {
       "category": "clothing",
       "date": "2025-12-01",
       "actual": 0.01225934926678581,
-      "predicted": 0.0031771130842892376
+      "predicted": 0.003184052561410064
     },
     {
       "category": "clothing",
       "date": "2026-01-01",
       "actual": -0.013407215611574355,
-      "predicted": 0.004182949027257521
+      "predicted": 0.004196342400386147
     },
     {
       "category": "clothing",
       "date": "2026-02-01",
       "actual": -0.03757397759178468,
-      "predicted": -0.010011949667562567
+      "predicted": -0.009983430786014505
     },
     {
       "category": "clothing",
       "date": "2026-03-01",
       "actual": -0.015071744469457063,
-      "predicted": -0.035465326397450425
+      "predicted": -0.03544163022806286
     },
     {
       "category": "clothing",
       "date": "2026-04-01",
       "actual": -0.04418610200539608,
-      "predicted": -0.011607894446734643
+      "predicted": -0.01157732476440547
     },
     {
       "category": "clothing",
       "date": "2026-05-01",
       "actual": -0.03379296990394132,
-      "predicted": -0.025759717959079713
+      "predicted": -0.025732096529727105
     },
     {
       "category": "clothing",
       "date": "2026-06-01",
       "actual": -0.09488831717767059,
-      "predicted": -0.03574491427156965
+      "predicted": -0.0357116558321957
     },
     {
       "category": "clothing",
       "date": "2026-07-01",
       "actual": -0.0603729381689313,
-      "predicted": -0.07170232950392165
+      "predicted": -0.07165582488230068
     },
     {
       "category": "clothing",
       "date": "2026-08-01",
       "actual": -0.09562744069643718,
-      "predicted": -0.04955733958886612
+      "predicted": -0.049516654838031714
     },
     {
       "category": "clothing",
       "date": "2026-09-01",
       "actual": -0.037692789946769646,
-      "predicted": -0.06305759315244852
+      "predicted": -0.06300794404078247
     },
     {
       "category": "clothing",
       "date": "2026-10-01",
       "actual": -0.06447576099813261,
-      "predicted": -0.03180415630072647
+      "predicted": -0.032129367718504984
     }
   ]
 }
